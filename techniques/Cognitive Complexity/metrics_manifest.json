@@ -1,0 +1,65 @@
+[
+  {
+    "class": "MaintainabilityEvaluationTechnicalDebtImpact",
+    "file": "MaintainabilityEvaluationTechnicalDebtImpact.java",
+    "classification": "Maintainability Evaluation",
+    "metric": "Technical Debt Impact",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26 + Lizard",
+    "excel_primary_tool": "PMD"
+  },
+  {
+    "class": "TestabilityAnalysisUnitTestComplexity",
+    "file": "TestabilityAnalysisUnitTestComplexity.java",
+    "classification": "Testability Analysis",
+    "metric": "Unit Test Complexity",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26 + Lizard",
+    "excel_primary_tool": "PMD"
+  },
+  {
+    "class": "RiskDetectionDefectProbability",
+    "file": "RiskDetectionDefectProbability.java",
+    "classification": "Risk Detection",
+    "metric": "Defect Probability",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26 + Lizard",
+    "excel_primary_tool": "PMD"
+  },
+  {
+    "class": "RefactoringGuidanceModularizationOpportunity",
+    "file": "RefactoringGuidanceModularizationOpportunity.java",
+    "classification": "Refactoring Guidance",
+    "metric": "Modularization Opportunity",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26 + Lizard",
+    "excel_primary_tool": "PMD"
+  },
+  {
+    "class": "CodeReviewSupportReviewerFatigueFactor",
+    "file": "CodeReviewSupportReviewerFatigueFactor.java",
+    "classification": "Code Review Support",
+    "metric": "Reviewer Fatigue Factor",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26 + Lizard",
+    "excel_primary_tool": "PMD"
+  },
+  {
+    "class": "TestingEffortPrioritizationQAResourceAllocation",
+    "file": "TestingEffortPrioritizationQAResourceAllocation.java",
+    "classification": "Testing Effort Prioritization",
+    "metric": "QA Resource Allocation",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26 + Lizard",
+    "excel_primary_tool": "PMD"
+  },
+  {
+    "class": "CodeUnderstandabilityAnalysisHumanCognitiveLoad",
+    "file": "CodeUnderstandabilityAnalysisHumanCognitiveLoad.java",
+    "classification": "Code Understandability Analysis",
+    "metric": "Human Cognitive Load",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26 + Lizard",
+    "excel_primary_tool": "PMD"
+  }
+]
