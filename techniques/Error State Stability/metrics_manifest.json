@@ -1,0 +1,11 @@
+[
+  {
+    "class": "ErrorRateMonitoring4xx5xxErrorRate%",
+    "file": "ErrorRateMonitoring4xx5xxErrorRate%.java",
+    "classification": "Error Rate Monitoring",
+    "metric": "4xx/5xx Error Rate %",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6"
+  }
+]

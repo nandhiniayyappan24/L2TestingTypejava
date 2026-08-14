@@ -1,0 +1,38 @@
+[
+  {
+    "class": "LoadTestingThroughputUnderLoad(RPS)",
+    "file": "LoadTestingThroughputUnderLoad(RPS).java",
+    "classification": "Load Testing",
+    "metric": "Throughput Under Load (RPS)",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6"
+  },
+  {
+    "class": "StressTestingPeakLoadDegradation%",
+    "file": "StressTestingPeakLoadDegradation%.java",
+    "classification": "Stress Testing",
+    "metric": "Peak Load Degradation %",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6"
+  },
+  {
+    "class": "BaselineComparisonTestingPerformanceRegressionDelta%",
+    "file": "BaselineComparisonTestingPerformanceRegressionDelta%.java",
+    "classification": "Baseline Comparison Testing",
+    "metric": "Performance Regression Delta %",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6"
+  },
+  {
+    "class": "ConcurrencyTestingMaxConcurrentUsers(VU)",
+    "file": "ConcurrencyTestingMaxConcurrentUsers(VU).java",
+    "classification": "Concurrency Testing",
+    "metric": "Max Concurrent Users (VU)",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6"
+  }
+]

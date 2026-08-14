@@ -1,0 +1,11 @@
+[
+  {
+    "class": "ConnectionPoolExhaustionTestingConnectionPoolSaturation%",
+    "file": "ConnectionPoolExhaustionTestingConnectionPoolSaturation%.java",
+    "classification": "Connection Pool Exhaustion Testing",
+    "metric": "Connection Pool Saturation %",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6 + DB metrics"
+  }
+]

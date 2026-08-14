@@ -1,0 +1,11 @@
+[
+  {
+    "class": "CPUUtilisationMonitoringAverageCPUUtilisation%(Soak)",
+    "file": "CPUUtilisationMonitoringAverageCPUUtilisation%(Soak).java",
+    "classification": "CPU Utilisation Monitoring",
+    "metric": "Average CPU Utilisation % (Soak)",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6 + Prometheus"
+  }
+]

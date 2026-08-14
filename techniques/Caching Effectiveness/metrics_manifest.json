@@ -1,0 +1,11 @@
+[
+  {
+    "class": "CacheHitRateTestingCacheHitRate%",
+    "file": "CacheHitRateTestingCacheHitRate%.java",
+    "classification": "Cache Hit Rate Testing",
+    "metric": "Cache Hit Rate %",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6 + Redis metrics"
+  }
+]

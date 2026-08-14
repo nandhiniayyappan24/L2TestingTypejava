@@ -1,0 +1,29 @@
+[
+  {
+    "class": "P95LatencyTestingP95ResponseTime(ms)",
+    "file": "P95LatencyTestingP95ResponseTime(ms).java",
+    "classification": "p95 Latency Testing",
+    "metric": "p95 Response Time (ms)",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6"
+  },
+  {
+    "class": "P99LatencyTestingP99ResponseTime(ms)",
+    "file": "P99LatencyTestingP99ResponseTime(ms).java",
+    "classification": "p99 Latency Testing",
+    "metric": "p99 Response Time (ms)",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6"
+  },
+  {
+    "class": "MeanResponseTimeMonitoringMeanResponseTime(ms)",
+    "file": "MeanResponseTimeMonitoringMeanResponseTime(ms).java",
+    "classification": "Mean Response Time Monitoring",
+    "metric": "Mean Response Time (ms)",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "class": "SoakTestingMemoryLeakScore",
+    "file": "SoakTestingMemoryLeakScore.java",
+    "classification": "Soak Testing",
+    "metric": "Memory Leak Score",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6"
+  }
+]

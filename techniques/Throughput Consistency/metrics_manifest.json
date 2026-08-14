@@ -1,0 +1,11 @@
+[
+  {
+    "class": "RequestSuccessRateSuccessfulRequestRate%",
+    "file": "RequestSuccessRateSuccessfulRequestRate%.java",
+    "classification": "Request Success Rate",
+    "metric": "Successful Request Rate %",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6"
+  }
+]

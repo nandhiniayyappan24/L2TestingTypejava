@@ -1,0 +1,212 @@
+{
+  "l2_testing_type": "Performance URL (API Service)",
+  "excel_sheet": "Performance URL (API Service)",
+  "primary_tools": {
+    "CK": "0.42.0",
+    "CPD": "7.26.0",
+    "Checkstyle": "10.21.1",
+    "Git": "2.47.1",
+    "JaCoCo": "0.8.14",
+    "OWASP-Dependency-Check": "12.1.0",
+    "PIT": "1.19.6",
+    "PMD": "7.26.0",
+    "SpotBugs": "4.10.3",
+    "Static-DU-JaCoCo-composite": "0.8.14",
+    "diff-cover": "9.2.0"
+  },
+  "secondary_tools": {
+    "PMD 7.26 + Lizard": "7.26",
+    "JaCoCo 0.8.14": "0.8.14",
+    "PMD 7.26": "7.26",
+    "CPD (PMD 7.26)": "7.26",
+    "PMD 7.26 + Checkstyle": "7.26",
+    "SpotBugs 4.10.3 + FindSecBugs 1.14": "4.10.3",
+    "OWASP Dep-Check 13 / Grype": "13.0.0",
+    "JaCoCo 0.8.14 (branch proxy)": "0.8.14",
+    "PIT 1.19.6": "1.19.6",
+    "diff-cover + JaCoCo 0.8.14": "0.8.14",
+    "custom def-use (JaCoCo + AST)": "0.8.14",
+    "git / PyDriller": "2.7"
+  },
+  "enterprise_java_tools": {
+    "CK": "17.0",
+    "CPD": "8.0",
+    "Checkstyle": "21.0",
+    "Git": "8.0",
+    "JaCoCo": "8.0",
+    "OWASP-Dependency-Check": "8.0",
+    "PIT": "8.0",
+    "PMD": "8.0",
+    "SpotBugs": "11.0",
+    "Static-DU-JaCoCo-composite": "8.0",
+    "diff-cover": "8.0"
+  },
+  "technique_count": 10,
+  "metric_count": 16,
+  "techniques": {
+    "Caching Effectiveness": [
+      {
+        "class": "CacheHitRateTestingCacheHitRate%",
+        "file": "CacheHitRateTestingCacheHitRate%.java",
+        "classification": "Cache Hit Rate Testing",
+        "metric": "Cache Hit Rate %",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6 + Redis metrics"
+      }
+    ],
+    "Connection Management": [
+      {
+        "class": "ConnectionPoolExhaustionTestingConnectionPoolSaturation%",
+        "file": "ConnectionPoolExhaustionTestingConnectionPoolSaturation%.java",
+        "classification": "Connection Pool Exhaustion Testing",
+        "metric": "Connection Pool Saturation %",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6 + DB metrics"
+      }
+    ],
+    "Endpoint Latency Profiling": [
+      {
+        "class": "SlowestEndpointDetectionTopNSlowestEndpoints(p95Ms)",
+        "file": "SlowestEndpointDetectionTopNSlowestEndpoints(p95Ms).java",
+        "classification": "Slowest Endpoint Detection",
+        "metric": "Top-N Slowest Endpoints (p95 ms)",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6"
+      }
+    ],
+    "Endurance Testing": [
+      {
+        "class": "SoakTestingMemoryLeakScore",
+        "file": "SoakTestingMemoryLeakScore.java",
+        "classification": "Soak Testing",
+        "metric": "Memory Leak Score",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6"
+      }
+    ],
+    "Error State Stability": [
+      {
+        "class": "ErrorRateMonitoring4xx5xxErrorRate%",
+        "file": "ErrorRateMonitoring4xx5xxErrorRate%.java",
+        "classification": "Error Rate Monitoring",
+        "metric": "4xx/5xx Error Rate %",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6"
+      }
+    ],
+    "Latency Consistency": [
+      {
+        "class": "P95LatencyTestingP95ResponseTime(ms)",
+        "file": "P95LatencyTestingP95ResponseTime(ms).java",
+        "classification": "p95 Latency Testing",
+        "metric": "p95 Response Time (ms)",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6"
+      },
+      {
+        "class": "P99LatencyTestingP99ResponseTime(ms)",
+        "file": "P99LatencyTestingP99ResponseTime(ms).java",
+        "classification": "p99 Latency Testing",
+        "metric": "p99 Response Time (ms)",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6"
+      },
+      {
+        "class": "MeanResponseTimeMonitoringMeanResponseTime(ms)",
+        "file": "MeanResponseTimeMonitoringMeanResponseTime(ms).java",
+        "classification": "Mean Response Time Monitoring",
+        "metric": "Mean Response Time (ms)",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6"
+      }
+    ],
+    "Load Signal Delta": [
+      {
+        "class": "LoadTestingThroughputUnderLoad(RPS)",
+        "file": "LoadTestingThroughputUnderLoad(RPS).java",
+        "classification": "Load Testing",
+        "metric": "Throughput Under Load (RPS)",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6"
+      },
+      {
+        "class": "StressTestingPeakLoadDegradation%",
+        "file": "StressTestingPeakLoadDegradation%.java",
+        "classification": "Stress Testing",
+        "metric": "Peak Load Degradation %",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6"
+      },
+      {
+        "class": "BaselineComparisonTestingPerformanceRegressionDelta%",
+        "file": "BaselineComparisonTestingPerformanceRegressionDelta%.java",
+        "classification": "Baseline Comparison Testing",
+        "metric": "Performance Regression Delta %",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6"
+      },
+      {
+        "class": "ConcurrencyTestingMaxConcurrentUsers(VU)",
+        "file": "ConcurrencyTestingMaxConcurrentUsers(VU).java",
+        "classification": "Concurrency Testing",
+        "metric": "Max Concurrent Users (VU)",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6"
+      }
+    ],
+    "Soak Testing": [
+      {
+        "class": "CPUUtilisationMonitoringAverageCPUUtilisation%(Soak)",
+        "file": "CPUUtilisationMonitoringAverageCPUUtilisation%(Soak).java",
+        "classification": "CPU Utilisation Monitoring",
+        "metric": "Average CPU Utilisation % (Soak)",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6 + Prometheus"
+      }
+    ],
+    "Spike Testing": [
+      {
+        "class": "TrafficSurgeHandlingSpikeRecoveryTime(s)",
+        "file": "TrafficSurgeHandlingSpikeRecoveryTime(s).java",
+        "classification": "Traffic Surge Handling",
+        "metric": "Spike Recovery Time (s)",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6"
+      },
+      {
+        "class": "ErrorRateDuringSpikeSpikeErrorRate%",
+        "file": "ErrorRateDuringSpikeSpikeErrorRate%.java",
+        "classification": "Error Rate During Spike",
+        "metric": "Spike Error Rate %",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6"
+      }
+    ],
+    "Throughput Consistency": [
+      {
+        "class": "RequestSuccessRateSuccessfulRequestRate%",
+        "file": "RequestSuccessRateSuccessfulRequestRate%.java",
+        "classification": "Request Success Rate",
+        "metric": "Successful Request Rate %",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "K6"
+      }
+    ]
+  }
+}

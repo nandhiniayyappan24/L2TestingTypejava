@@ -1,0 +1,11 @@
+[
+  {
+    "class": "SlowestEndpointDetectionTopNSlowestEndpoints(p95Ms)",
+    "file": "SlowestEndpointDetectionTopNSlowestEndpoints(p95Ms).java",
+    "classification": "Slowest Endpoint Detection",
+    "metric": "Top-N Slowest Endpoints (p95 ms)",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6"
+  }
+]

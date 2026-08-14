@@ -1,0 +1,20 @@
+[
+  {
+    "class": "TrafficSurgeHandlingSpikeRecoveryTime(s)",
+    "file": "TrafficSurgeHandlingSpikeRecoveryTime(s).java",
+    "classification": "Traffic Surge Handling",
+    "metric": "Spike Recovery Time (s)",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6"
+  },
+  {
+    "class": "ErrorRateDuringSpikeSpikeErrorRate%",
+    "file": "ErrorRateDuringSpikeSpikeErrorRate%.java",
+    "classification": "Error Rate During Spike",
+    "metric": "Spike Error Rate %",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "K6"
+  }
+]
