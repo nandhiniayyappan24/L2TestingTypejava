@@ -1,0 +1,196 @@
+{
+  "l2_testing_type": "Data Flow Testing",
+  "excel_sheet": "White Box",
+  "primary_tools": {
+    "CK": "0.42.0",
+    "CPD": "7.26.0",
+    "Checkstyle": "10.21.1",
+    "Git": "2.47.1",
+    "JaCoCo": "0.8.14",
+    "OWASP-Dependency-Check": "12.1.0",
+    "PIT": "1.19.6",
+    "PMD": "7.26.0",
+    "SpotBugs": "4.10.3",
+    "Static-DU-JaCoCo-composite": "0.8.14",
+    "diff-cover": "9.2.0"
+  },
+  "secondary_tools": {
+    "PMD 7.26 + Lizard": "7.26",
+    "JaCoCo 0.8.14": "0.8.14",
+    "PMD 7.26": "7.26",
+    "CPD (PMD 7.26)": "7.26",
+    "PMD 7.26 + Checkstyle": "7.26",
+    "SpotBugs 4.10.3 + FindSecBugs 1.14": "4.10.3",
+    "OWASP Dep-Check 13 / Grype": "13.0.0",
+    "JaCoCo 0.8.14 (branch proxy)": "0.8.14",
+    "PIT 1.19.6": "1.19.6",
+    "diff-cover + JaCoCo 0.8.14": "0.8.14",
+    "custom def-use (JaCoCo + AST)": "0.8.14",
+    "git / PyDriller": "2.7"
+  },
+  "enterprise_java_tools": {
+    "CK": "17.0",
+    "CPD": "8.0",
+    "Checkstyle": "21.0",
+    "Git": "8.0",
+    "JaCoCo": "8.0",
+    "OWASP-Dependency-Check": "8.0",
+    "PIT": "8.0",
+    "PMD": "8.0",
+    "SpotBugs": "11.0",
+    "Static-DU-JaCoCo-composite": "8.0",
+    "diff-cover": "8.0"
+  },
+  "technique_count": 2,
+  "metric_count": 16,
+  "techniques": {
+    "All Definition Coverage": [
+      {
+        "class": "VariableDefinitionDetectionAllDefsCoverage%",
+        "file": "VariableDefinitionDetectionAllDefsCoverage%.java",
+        "classification": "Variable Definition Detection",
+        "metric": "All-Defs Coverage %",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Static DU (ASM-DefUse / Spoon / ba-dua) + JaCoCo execution witness \u2014 NOT JaCoCo alonePIT"
+      },
+      {
+        "class": "DefinitionUseMappingDataPathCorrelation",
+        "file": "DefinitionUseMappingDataPathCorrelation.java",
+        "classification": "Definition-Use Mapping",
+        "metric": "Data Path Correlation",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Static DU graph + JaCoCo line/branch (mb,cb) + optional ba-dua"
+      },
+      {
+        "class": "CoverageMeasurementDUPathValidation",
+        "file": "CoverageMeasurementDUPathValidation.java",
+        "classification": "Coverage Measurement",
+        "metric": "DU-Path Validation",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Static DU-path enumeration + JaCoCo"
+      },
+      {
+        "class": "UncoveredDefinitionDetectionDeadDataIdentification",
+        "file": "UncoveredDefinitionDetectionDeadDataIdentification.java",
+        "classification": "Uncovered Definition Detection",
+        "metric": "Dead Data Identification",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Static DU + JaCoCo ghost lines (mi>0, ci=0)"
+      },
+      {
+        "class": "EdgeCaseHandlingNullAndBoundaryFlowAnalysis",
+        "file": "EdgeCaseHandlingNullAndBoundaryFlowAnalysis.java",
+        "classification": "Edge Case Handling",
+        "metric": "Null and Boundary Flow Analysis",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "JaCoCo branch probes + SpotBugs null patterns (NP_*) + optional Checker/NullAway"
+      },
+      {
+        "class": "ReportingValidationAuditTrailVerification",
+        "file": "ReportingValidationAuditTrailVerification.java",
+        "classification": "Reporting Validation",
+        "metric": "Audit Trail Verification",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "JaCoCo report metadata + CI git SHA + tool versions"
+      }
+    ],
+    "All Uses Coverage": [
+      {
+        "class": "ComputationalUseDetection(CUse)DataProcessingValidation",
+        "file": "ComputationalUseDetection(CUse)DataProcessingValidation.java",
+        "classification": "Computational Use Detection (C-Use)",
+        "metric": "Data Processing Validation",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "JaCoCo jacoco.xml (execution) + static DU / ba-dua for true use sets"
+      },
+      {
+        "class": "PredicateUseDetection(PUse)LogicInfluenceAssessment",
+        "file": "PredicateUseDetection(PUse)LogicInfluenceAssessment.java",
+        "classification": "Predicate Use Detection (P-Use)",
+        "metric": "Logic Influence Assessment",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "JaCoCo BRANCH + line mb/cb"
+      },
+      {
+        "class": "DefinitionUsePairIdentificationPathCorrelationMapping",
+        "file": "DefinitionUsePairIdentificationPathCorrelationMapping.java",
+        "classification": "Definition-Use Pair Identification",
+        "metric": "Path Correlation Mapping",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "JaCoCo line + branch probes (CFG path proxy)"
+      },
+      {
+        "class": "AllUsesCoverageVerificationComprehensiveDataProofing",
+        "file": "AllUsesCoverageVerificationComprehensiveDataProofing.java",
+        "classification": "All-Uses Coverage Verification",
+        "metric": "Comprehensive Data Proofing",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "JaCoCo LINE + BRANCH + INSTRUCTION rollups"
+      },
+      {
+        "class": "PartialUsesCoverageDetectionDataFlowGapAnalysis",
+        "file": "PartialUsesCoverageDetectionDataFlowGapAnalysis.java",
+        "classification": "Partial Uses Coverage Detection",
+        "metric": "Data Flow Gap Analysis",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "JaCoCo ghost lines + high-mi partial lines"
+      },
+      {
+        "class": "MultipleDefinitionsHandlingAmbiguityResolution",
+        "file": "MultipleDefinitionsHandlingAmbiguityResolution.java",
+        "classification": "Multiple Definitions Handling",
+        "metric": "Ambiguity Resolution",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "JaCoCo branch probes mb/cb"
+      },
+      {
+        "class": "CrossFunctionUseDetectionInterProceduralTracking",
+        "file": "CrossFunctionUseDetectionInterProceduralTracking.java",
+        "classification": "Cross-Function Use Detection",
+        "metric": "Inter-procedural Tracking",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "JaCoCo method/class LINE counters + call-stack tests (manual/IT)"
+      },
+      {
+        "class": "UnreachableUseDetectionGhostUseIdentification",
+        "file": "UnreachableUseDetectionGhostUseIdentification.java",
+        "classification": "Unreachable Use Detection",
+        "metric": "Ghost Use Identification",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "JaCoCo ghost lines (mi>0, ci=0) + static use map"
+      },
+      {
+        "class": "CoverageReportingValidationDataIntegrityAudit",
+        "file": "CoverageReportingValidationDataIntegrityAudit.java",
+        "classification": "Coverage Reporting Validation",
+        "metric": "Data Integrity Audit",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "JaCoCo sessioninfo + report metadata + CI SHA (external)"
+      },
+      {
+        "class": "VariableUseDetectionAllUsesCoverage%",
+        "file": "VariableUseDetectionAllUsesCoverage%.java",
+        "classification": "Variable Use Detection",
+        "metric": "All-Uses Coverage %",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Static DU / ba-dua (|U|) + JaCoCo execution witness"
+      }
+    ]
+  }
+}

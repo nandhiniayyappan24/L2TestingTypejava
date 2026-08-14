@@ -1,0 +1,92 @@
+[
+  {
+    "class": "ComputationalUseDetection(CUse)DataProcessingValidation",
+    "file": "ComputationalUseDetection(CUse)DataProcessingValidation.java",
+    "classification": "Computational Use Detection (C-Use)",
+    "metric": "Data Processing Validation",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "JaCoCo jacoco.xml (execution) + static DU / ba-dua for true use sets"
+  },
+  {
+    "class": "PredicateUseDetection(PUse)LogicInfluenceAssessment",
+    "file": "PredicateUseDetection(PUse)LogicInfluenceAssessment.java",
+    "classification": "Predicate Use Detection (P-Use)",
+    "metric": "Logic Influence Assessment",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "JaCoCo BRANCH + line mb/cb"
+  },
+  {
+    "class": "DefinitionUsePairIdentificationPathCorrelationMapping",
+    "file": "DefinitionUsePairIdentificationPathCorrelationMapping.java",
+    "classification": "Definition-Use Pair Identification",
+    "metric": "Path Correlation Mapping",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "JaCoCo line + branch probes (CFG path proxy)"
+  },
+  {
+    "class": "AllUsesCoverageVerificationComprehensiveDataProofing",
+    "file": "AllUsesCoverageVerificationComprehensiveDataProofing.java",
+    "classification": "All-Uses Coverage Verification",
+    "metric": "Comprehensive Data Proofing",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "JaCoCo LINE + BRANCH + INSTRUCTION rollups"
+  },
+  {
+    "class": "PartialUsesCoverageDetectionDataFlowGapAnalysis",
+    "file": "PartialUsesCoverageDetectionDataFlowGapAnalysis.java",
+    "classification": "Partial Uses Coverage Detection",
+    "metric": "Data Flow Gap Analysis",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "JaCoCo ghost lines + high-mi partial lines"
+  },
+  {
+    "class": "MultipleDefinitionsHandlingAmbiguityResolution",
+    "file": "MultipleDefinitionsHandlingAmbiguityResolution.java",
+    "classification": "Multiple Definitions Handling",
+    "metric": "Ambiguity Resolution",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "JaCoCo branch probes mb/cb"
+  },
+  {
+    "class": "CrossFunctionUseDetectionInterProceduralTracking",
+    "file": "CrossFunctionUseDetectionInterProceduralTracking.java",
+    "classification": "Cross-Function Use Detection",
+    "metric": "Inter-procedural Tracking",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "JaCoCo method/class LINE counters + call-stack tests (manual/IT)"
+  },
+  {
+    "class": "UnreachableUseDetectionGhostUseIdentification",
+    "file": "UnreachableUseDetectionGhostUseIdentification.java",
+    "classification": "Unreachable Use Detection",
+    "metric": "Ghost Use Identification",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "JaCoCo ghost lines (mi>0, ci=0) + static use map"
+  },
+  {
+    "class": "CoverageReportingValidationDataIntegrityAudit",
+    "file": "CoverageReportingValidationDataIntegrityAudit.java",
+    "classification": "Coverage Reporting Validation",
+    "metric": "Data Integrity Audit",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "JaCoCo sessioninfo + report metadata + CI SHA (external)"
+  },
+  {
+    "class": "VariableUseDetectionAllUsesCoverage%",
+    "file": "VariableUseDetectionAllUsesCoverage%.java",
+    "classification": "Variable Use Detection",
+    "metric": "All-Uses Coverage %",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Static DU / ba-dua (|U|) + JaCoCo execution witness"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "class": "VariableDefinitionDetectionAllDefsCoverage%",
+    "file": "VariableDefinitionDetectionAllDefsCoverage%.java",
+    "classification": "Variable Definition Detection",
+    "metric": "All-Defs Coverage %",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Static DU (ASM-DefUse / Spoon / ba-dua) + JaCoCo execution witness \u2014 NOT JaCoCo alonePIT"
+  },
+  {
+    "class": "DefinitionUseMappingDataPathCorrelation",
+    "file": "DefinitionUseMappingDataPathCorrelation.java",
+    "classification": "Definition-Use Mapping",
+    "metric": "Data Path Correlation",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Static DU graph + JaCoCo line/branch (mb,cb) + optional ba-dua"
+  },
+  {
+    "class": "CoverageMeasurementDUPathValidation",
+    "file": "CoverageMeasurementDUPathValidation.java",
+    "classification": "Coverage Measurement",
+    "metric": "DU-Path Validation",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Static DU-path enumeration + JaCoCo"
+  },
+  {
+    "class": "UncoveredDefinitionDetectionDeadDataIdentification",
+    "file": "UncoveredDefinitionDetectionDeadDataIdentification.java",
+    "classification": "Uncovered Definition Detection",
+    "metric": "Dead Data Identification",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Static DU + JaCoCo ghost lines (mi>0, ci=0)"
+  },
+  {
+    "class": "EdgeCaseHandlingNullAndBoundaryFlowAnalysis",
+    "file": "EdgeCaseHandlingNullAndBoundaryFlowAnalysis.java",
+    "classification": "Edge Case Handling",
+    "metric": "Null and Boundary Flow Analysis",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "JaCoCo branch probes + SpotBugs null patterns (NP_*) + optional Checker/NullAway"
+  },
+  {
+    "class": "ReportingValidationAuditTrailVerification",
+    "file": "ReportingValidationAuditTrailVerification.java",
+    "classification": "Reporting Validation",
+    "metric": "Audit Trail Verification",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "JaCoCo report metadata + CI git SHA + tool versions"
+  }
+]
