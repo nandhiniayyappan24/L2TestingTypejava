@@ -1,0 +1,29 @@
+[
+  {
+    "class": "HardcodedSecretDetectionSecretsExposedInCodeCount",
+    "file": "HardcodedSecretDetectionSecretsExposedInCodeCount.java",
+    "classification": "Hardcoded Secret Detection",
+    "metric": "Secrets Exposed in Code Count",
+    "primary_tool": "OWASP-Dependency-Check",
+    "secondary_tool": "OWASP Dep-Check 13 / Grype",
+    "excel_primary_tool": "Gitleaks"
+  },
+  {
+    "class": "PreCommitSecretPreventionBlockedSecretCommitCount",
+    "file": "PreCommitSecretPreventionBlockedSecretCommitCount.java",
+    "classification": "Pre-Commit Secret Prevention",
+    "metric": "Blocked Secret Commit Count",
+    "primary_tool": "SpotBugs",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "detect-secrets"
+  },
+  {
+    "class": "SecretsInGitHistoryHistoricalSecretExposureCount",
+    "file": "SecretsInGitHistoryHistoricalSecretExposureCount.java",
+    "classification": "Secrets in Git History",
+    "metric": "Historical Secret Exposure Count",
+    "primary_tool": "OWASP-Dependency-Check",
+    "secondary_tool": "OWASP Dep-Check 13 / Grype",
+    "excel_primary_tool": "Trufflehog"
+  }
+]

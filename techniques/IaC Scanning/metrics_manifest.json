@@ -1,0 +1,38 @@
+[
+  {
+    "class": "OpenSecurityGroupRuleDetectionOpenFirewallRuleCount",
+    "file": "OpenSecurityGroupRuleDetectionOpenFirewallRuleCount.java",
+    "classification": "Open Security Group Rule Detection",
+    "metric": "Open Firewall Rule Count",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26 + Checkstyle",
+    "excel_primary_tool": "Checkov / tfsec"
+  },
+  {
+    "class": "UnencryptedStorageDefinitionUnencryptedStorageCount",
+    "file": "UnencryptedStorageDefinitionUnencryptedStorageCount.java",
+    "classification": "Unencrypted Storage Definition",
+    "metric": "Unencrypted Storage Count",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26 + Checkstyle",
+    "excel_primary_tool": "Checkov / tfsec"
+  },
+  {
+    "class": "PubliclyExposedResourceDetectionPublicStorageBucketCount",
+    "file": "PubliclyExposedResourceDetectionPublicStorageBucketCount.java",
+    "classification": "Publicly Exposed Resource Detection",
+    "metric": "Public Storage Bucket Count",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26 + Checkstyle",
+    "excel_primary_tool": "Checkov / kics"
+  },
+  {
+    "class": "CISBenchmarkComplianceCISBenchmarkViolationCount",
+    "file": "CISBenchmarkComplianceCISBenchmarkViolationCount.java",
+    "classification": "CIS Benchmark Compliance",
+    "metric": "CIS Benchmark Violation Count",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26 + Checkstyle",
+    "excel_primary_tool": "Checkov"
+  }
+]
