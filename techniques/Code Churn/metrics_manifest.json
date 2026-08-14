@@ -1,0 +1,47 @@
+[
+  {
+    "class": "RiskBasedTestingPrioritizationCodeChurnScore",
+    "file": "RiskBasedTestingPrioritizationCodeChurnScore.java",
+    "classification": "Risk-Based Testing Prioritization",
+    "metric": "Code Churn Score",
+    "primary_tool": "Git",
+    "secondary_tool": "git / PyDriller",
+    "excel_primary_tool": "Git (log, numstat) + documented composite proxy"
+  },
+  {
+    "class": "RegressionTestingFocusImpactDrivenVerification",
+    "file": "RegressionTestingFocusImpactDrivenVerification.java",
+    "classification": "Regression Testing Focus",
+    "metric": "Impact-Driven Verification",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Git + JaCoCo jacoco.xml (optional) + diff-coverage (recommended)"
+  },
+  {
+    "class": "DefectPredictionFaultProbabilityModeling",
+    "file": "DefectPredictionFaultProbabilityModeling.java",
+    "classification": "Defect Prediction",
+    "metric": "Fault Probability Modeling",
+    "primary_tool": "Git",
+    "secondary_tool": "git / PyDriller",
+    "excel_primary_tool": "Git history density + optional defect linkage (external)"
+  },
+  {
+    "class": "TestCaseMaintenanceIdentificationValidationSuiteUpdates",
+    "file": "TestCaseMaintenanceIdentificationValidationSuiteUpdates.java",
+    "classification": "Test Case Maintenance Identification",
+    "metric": "Validation Suite Updates",
+    "primary_tool": "Git",
+    "secondary_tool": "git / PyDriller",
+    "excel_primary_tool": "Git path analysis (test vs main)"
+  },
+  {
+    "class": "ChangeImpactAnalysisSideEffectMapping",
+    "file": "ChangeImpactAnalysisSideEffectMapping.java",
+    "classification": "Change Impact Analysis",
+    "metric": "Side Effect Mapping",
+    "primary_tool": "Git",
+    "secondary_tool": "git / PyDriller",
+    "excel_primary_tool": "Git hotspots + architecture/import tools (manual)"
+  }
+]
