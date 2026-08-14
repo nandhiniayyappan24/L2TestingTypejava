@@ -1,0 +1,56 @@
+[
+  {
+    "class": "StaticAnalysisMetricExecutionPathIntegrity",
+    "file": "StaticAnalysisMetricExecutionPathIntegrity.java",
+    "classification": "Static Analysis Metric",
+    "metric": "Execution Path Integrity",
+    "primary_tool": "CK",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "CK"
+  },
+  {
+    "class": "DecisionCoverageDecisionOutcomeVerification",
+    "file": "DecisionCoverageDecisionOutcomeVerification.java",
+    "classification": "Decision Coverage",
+    "metric": "Decision Outcome Verification",
+    "primary_tool": "CK",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "CK"
+  },
+  {
+    "class": "ConditionCoverageLogicalSubExpressionValidation",
+    "file": "ConditionCoverageLogicalSubExpressionValidation.java",
+    "classification": "Condition Coverage",
+    "metric": "Logical Sub-expression Validation",
+    "primary_tool": "CK",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "CK"
+  },
+  {
+    "class": "LogicCoverageMetricTotalLogicalCombinatorialCoverage",
+    "file": "LogicCoverageMetricTotalLogicalCombinatorialCoverage.java",
+    "classification": "Logic Coverage Metric",
+    "metric": "Total Logical Combinatorial Coverage",
+    "primary_tool": "CK",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "CK"
+  },
+  {
+    "class": "MaintainabilityAnalysisTechnicalDebtImpact",
+    "file": "MaintainabilityAnalysisTechnicalDebtImpact.java",
+    "classification": "Maintainability Analysis",
+    "metric": "Technical Debt Impact",
+    "primary_tool": "CK",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "CK"
+  },
+  {
+    "class": "TestPrioritizationQAResourceAllocation",
+    "file": "TestPrioritizationQAResourceAllocation.java",
+    "classification": "Test Prioritization",
+    "metric": "QA Resource Allocation",
+    "primary_tool": "CK",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "CK"
+  }
+]

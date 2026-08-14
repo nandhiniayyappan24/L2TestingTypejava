@@ -1,0 +1,104 @@
+{
+  "l2_testing_type": "Structural Analysis",
+  "excel_sheet": "White Box",
+  "primary_tools": {
+    "CK": "0.42.0",
+    "CPD": "7.26.0",
+    "Checkstyle": "10.21.1",
+    "Git": "2.47.1",
+    "JaCoCo": "0.8.14",
+    "OWASP-Dependency-Check": "12.1.0",
+    "PIT": "1.19.6",
+    "PMD": "7.26.0",
+    "SpotBugs": "4.10.3",
+    "Static-DU-JaCoCo-composite": "0.8.14",
+    "diff-cover": "9.2.0"
+  },
+  "secondary_tools": {
+    "PMD 7.26 + Lizard": "7.26",
+    "JaCoCo 0.8.14": "0.8.14",
+    "PMD 7.26": "7.26",
+    "CPD (PMD 7.26)": "7.26",
+    "PMD 7.26 + Checkstyle": "7.26",
+    "SpotBugs 4.10.3 + FindSecBugs 1.14": "4.10.3",
+    "OWASP Dep-Check 13 / Grype": "13.0.0",
+    "JaCoCo 0.8.14 (branch proxy)": "0.8.14",
+    "PIT 1.19.6": "1.19.6",
+    "diff-cover + JaCoCo 0.8.14": "0.8.14",
+    "custom def-use (JaCoCo + AST)": "0.8.14",
+    "git / PyDriller": "2.7"
+  },
+  "enterprise_java_tools": {
+    "CK": "17.0",
+    "CPD": "8.0",
+    "Checkstyle": "21.0",
+    "Git": "8.0",
+    "JaCoCo": "8.0",
+    "OWASP-Dependency-Check": "8.0",
+    "PIT": "8.0",
+    "PMD": "8.0",
+    "SpotBugs": "11.0",
+    "Static-DU-JaCoCo-composite": "8.0",
+    "diff-cover": "8.0"
+  },
+  "technique_count": 1,
+  "metric_count": 6,
+  "techniques": {
+    "Cyclomatic Complexity": [
+      {
+        "class": "StaticAnalysisMetricExecutionPathIntegrity",
+        "file": "StaticAnalysisMetricExecutionPathIntegrity.java",
+        "classification": "Static Analysis Metric",
+        "metric": "Execution Path Integrity",
+        "primary_tool": "CK",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "CK"
+      },
+      {
+        "class": "DecisionCoverageDecisionOutcomeVerification",
+        "file": "DecisionCoverageDecisionOutcomeVerification.java",
+        "classification": "Decision Coverage",
+        "metric": "Decision Outcome Verification",
+        "primary_tool": "CK",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "CK"
+      },
+      {
+        "class": "ConditionCoverageLogicalSubExpressionValidation",
+        "file": "ConditionCoverageLogicalSubExpressionValidation.java",
+        "classification": "Condition Coverage",
+        "metric": "Logical Sub-expression Validation",
+        "primary_tool": "CK",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "CK"
+      },
+      {
+        "class": "LogicCoverageMetricTotalLogicalCombinatorialCoverage",
+        "file": "LogicCoverageMetricTotalLogicalCombinatorialCoverage.java",
+        "classification": "Logic Coverage Metric",
+        "metric": "Total Logical Combinatorial Coverage",
+        "primary_tool": "CK",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "CK"
+      },
+      {
+        "class": "MaintainabilityAnalysisTechnicalDebtImpact",
+        "file": "MaintainabilityAnalysisTechnicalDebtImpact.java",
+        "classification": "Maintainability Analysis",
+        "metric": "Technical Debt Impact",
+        "primary_tool": "CK",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "CK"
+      },
+      {
+        "class": "TestPrioritizationQAResourceAllocation",
+        "file": "TestPrioritizationQAResourceAllocation.java",
+        "classification": "Test Prioritization",
+        "metric": "QA Resource Allocation",
+        "primary_tool": "CK",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "CK"
+      }
+    ]
+  }
+}
