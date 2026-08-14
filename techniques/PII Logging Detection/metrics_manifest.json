@@ -1,0 +1,11 @@
+[
+  {
+    "class": "PIIInLogStatementsPIILogStatementCount",
+    "file": "PIIInLogStatementsPIILogStatementCount.java",
+    "classification": "PII in Log Statements",
+    "metric": "PII Log Statement Count",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Semgrep (custom rules)"
+  }
+]

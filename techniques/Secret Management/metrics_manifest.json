@@ -1,0 +1,11 @@
+[
+  {
+    "class": "SecretsInRepoHistoryHistoricalSecretExposureCount",
+    "file": "SecretsInRepoHistoryHistoricalSecretExposureCount.java",
+    "classification": "Secrets in Repo History",
+    "metric": "Historical Secret Exposure Count",
+    "primary_tool": "OWASP-Dependency-Check",
+    "secondary_tool": "OWASP Dep-Check 13 / Grype",
+    "excel_primary_tool": "Trufflehog"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "class": "OpenSecurityGroupRuleDetectionOpenFirewallRuleCount(IaC)",
+    "file": "OpenSecurityGroupRuleDetectionOpenFirewallRuleCount(IaC).java",
+    "classification": "Open Security Group Rule Detection",
+    "metric": "Open Firewall Rule Count (IaC)",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26 + Checkstyle",
+    "excel_primary_tool": "Checkov / tfsec"
+  },
+  {
+    "class": "UnencryptedStorageDefinitionUnencryptedStorageCount(IaC)",
+    "file": "UnencryptedStorageDefinitionUnencryptedStorageCount(IaC).java",
+    "classification": "Unencrypted Storage Definition",
+    "metric": "Unencrypted Storage Count (IaC)",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26 + Checkstyle",
+    "excel_primary_tool": "Checkov / tfsec"
+  },
+  {
+    "class": "PubliclyExposedResourceDetectionPublicStorageBucketCount(IaC)",
+    "file": "PubliclyExposedResourceDetectionPublicStorageBucketCount(IaC).java",
+    "classification": "Publicly Exposed Resource Detection",
+    "metric": "Public Storage Bucket Count (IaC)",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26 + Checkstyle",
+    "excel_primary_tool": "Checkov / kics"
+  },
+  {
+    "class": "CISBenchmarkComplianceCISBenchmarkViolationCount(IaC)",
+    "file": "CISBenchmarkComplianceCISBenchmarkViolationCount(IaC).java",
+    "classification": "CIS Benchmark Compliance",
+    "metric": "CIS Benchmark Violation Count (IaC)",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26 + Checkstyle",
+    "excel_primary_tool": "Checkov"
+  }
+]

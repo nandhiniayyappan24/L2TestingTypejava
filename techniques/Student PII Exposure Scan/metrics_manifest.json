@@ -1,0 +1,11 @@
+[
+  {
+    "class": "PIIInCodebaseDetectionPIIInCodebaseCount",
+    "file": "PIIInCodebaseDetectionPIIInCodebaseCount.java",
+    "classification": "PII in Codebase Detection",
+    "metric": "PII in Codebase Count",
+    "primary_tool": "SpotBugs",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "Microsoft Presidio (fed files)"
+  }
+]

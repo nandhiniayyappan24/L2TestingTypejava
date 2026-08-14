@@ -1,0 +1,150 @@
+{
+  "l2_testing_type": "Compliance Code (Repository)",
+  "excel_sheet": "Compliance Code (Repository)",
+  "primary_tools": {
+    "CK": "0.42.0",
+    "CPD": "7.26.0",
+    "Checkstyle": "10.21.1",
+    "Git": "2.47.1",
+    "JaCoCo": "0.8.14",
+    "OWASP-Dependency-Check": "12.1.0",
+    "PIT": "1.19.6",
+    "PMD": "7.26.0",
+    "SpotBugs": "4.10.3",
+    "Static-DU-JaCoCo-composite": "0.8.14",
+    "diff-cover": "9.2.0"
+  },
+  "secondary_tools": {
+    "PMD 7.26 + Lizard": "7.26",
+    "JaCoCo 0.8.14": "0.8.14",
+    "PMD 7.26": "7.26",
+    "CPD (PMD 7.26)": "7.26",
+    "PMD 7.26 + Checkstyle": "7.26",
+    "SpotBugs 4.10.3 + FindSecBugs 1.14": "4.10.3",
+    "OWASP Dep-Check 13 / Grype": "13.0.0",
+    "JaCoCo 0.8.14 (branch proxy)": "0.8.14",
+    "PIT 1.19.6": "1.19.6",
+    "diff-cover + JaCoCo 0.8.14": "0.8.14",
+    "custom def-use (JaCoCo + AST)": "0.8.14",
+    "git / PyDriller": "2.7"
+  },
+  "enterprise_java_tools": {
+    "CK": "17.0",
+    "CPD": "8.0",
+    "Checkstyle": "21.0",
+    "Git": "8.0",
+    "JaCoCo": "8.0",
+    "OWASP-Dependency-Check": "8.0",
+    "PIT": "8.0",
+    "PMD": "8.0",
+    "SpotBugs": "11.0",
+    "Static-DU-JaCoCo-composite": "8.0",
+    "diff-cover": "8.0"
+  },
+  "technique_count": 6,
+  "metric_count": 10,
+  "techniques": {
+    "Change Management Testing": [
+      {
+        "class": "ChangeControlVerificationUnreviewedChangeCount",
+        "file": "ChangeControlVerificationUnreviewedChangeCount.java",
+        "classification": "Change Control Verification",
+        "metric": "Unreviewed Change Count",
+        "primary_tool": "Git",
+        "secondary_tool": "git / PyDriller",
+        "excel_primary_tool": "GitHub Branch Protection API"
+      }
+    ],
+    "IaC Security Scanning": [
+      {
+        "class": "OpenSecurityGroupRuleDetectionOpenFirewallRuleCount(IaC)",
+        "file": "OpenSecurityGroupRuleDetectionOpenFirewallRuleCount(IaC).java",
+        "classification": "Open Security Group Rule Detection",
+        "metric": "Open Firewall Rule Count (IaC)",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26 + Checkstyle",
+        "excel_primary_tool": "Checkov / tfsec"
+      },
+      {
+        "class": "UnencryptedStorageDefinitionUnencryptedStorageCount(IaC)",
+        "file": "UnencryptedStorageDefinitionUnencryptedStorageCount(IaC).java",
+        "classification": "Unencrypted Storage Definition",
+        "metric": "Unencrypted Storage Count (IaC)",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26 + Checkstyle",
+        "excel_primary_tool": "Checkov / tfsec"
+      },
+      {
+        "class": "PubliclyExposedResourceDetectionPublicStorageBucketCount(IaC)",
+        "file": "PubliclyExposedResourceDetectionPublicStorageBucketCount(IaC).java",
+        "classification": "Publicly Exposed Resource Detection",
+        "metric": "Public Storage Bucket Count (IaC)",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26 + Checkstyle",
+        "excel_primary_tool": "Checkov / kics"
+      },
+      {
+        "class": "CISBenchmarkComplianceCISBenchmarkViolationCount(IaC)",
+        "file": "CISBenchmarkComplianceCISBenchmarkViolationCount(IaC).java",
+        "classification": "CIS Benchmark Compliance",
+        "metric": "CIS Benchmark Violation Count (IaC)",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26 + Checkstyle",
+        "excel_primary_tool": "Checkov"
+      }
+    ],
+    "PII Logging Detection": [
+      {
+        "class": "PIIInLogStatementsPIILogStatementCount",
+        "file": "PIIInLogStatementsPIILogStatementCount.java",
+        "classification": "PII in Log Statements",
+        "metric": "PII Log Statement Count",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Semgrep (custom rules)"
+      }
+    ],
+    "Secret Detection": [
+      {
+        "class": "HardcodedSecretScanSecretsExposedInCodeCount",
+        "file": "HardcodedSecretScanSecretsExposedInCodeCount.java",
+        "classification": "Hardcoded Secret Scan",
+        "metric": "Secrets Exposed in Code Count",
+        "primary_tool": "OWASP-Dependency-Check",
+        "secondary_tool": "OWASP Dep-Check 13 / Grype",
+        "excel_primary_tool": "Gitleaks / Trufflehog"
+      },
+      {
+        "class": "PreCommitSecretPreventionBlockedSecretCommitCount",
+        "file": "PreCommitSecretPreventionBlockedSecretCommitCount.java",
+        "classification": "Pre-Commit Secret Prevention",
+        "metric": "Blocked Secret Commit Count",
+        "primary_tool": "OWASP-Dependency-Check",
+        "secondary_tool": "OWASP Dep-Check 13 / Grype",
+        "excel_primary_tool": "detect-secrets / Gitleaks"
+      }
+    ],
+    "Secret Management": [
+      {
+        "class": "SecretsInRepoHistoryHistoricalSecretExposureCount",
+        "file": "SecretsInRepoHistoryHistoricalSecretExposureCount.java",
+        "classification": "Secrets in Repo History",
+        "metric": "Historical Secret Exposure Count",
+        "primary_tool": "OWASP-Dependency-Check",
+        "secondary_tool": "OWASP Dep-Check 13 / Grype",
+        "excel_primary_tool": "Trufflehog"
+      }
+    ],
+    "Student PII Exposure Scan": [
+      {
+        "class": "PIIInCodebaseDetectionPIIInCodebaseCount",
+        "file": "PIIInCodebaseDetectionPIIInCodebaseCount.java",
+        "classification": "PII in Codebase Detection",
+        "metric": "PII in Codebase Count",
+        "primary_tool": "SpotBugs",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "Microsoft Presidio (fed files)"
+      }
+    ]
+  }
+}
