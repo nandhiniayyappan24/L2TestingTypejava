@@ -1,0 +1,11 @@
+[
+  {
+    "class": "ThreadSafetyPatternDetectionRaceConditionRiskCount",
+    "file": "ThreadSafetyPatternDetectionRaceConditionRiskCount.java",
+    "classification": "Thread-Safety Pattern Detection",
+    "metric": "Race Condition Risk Count",
+    "primary_tool": "SpotBugs",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "Semgrep (concurrency rules)"
+  }
+]

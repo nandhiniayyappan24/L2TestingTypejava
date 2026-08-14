@@ -1,0 +1,11 @@
+[
+  {
+    "class": "PerformanceTestCodeCoveragePerformanceTestCoverage%",
+    "file": "PerformanceTestCodeCoveragePerformanceTestCoverage%.java",
+    "classification": "Performance Test Code Coverage",
+    "metric": "Performance Test Coverage %",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Coverage.py"
+  }
+]

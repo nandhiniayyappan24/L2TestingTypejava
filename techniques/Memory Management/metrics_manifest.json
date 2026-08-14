@@ -1,0 +1,11 @@
+[
+  {
+    "class": "MemoryAllocationPatternAnalysisLargeAllocationInLoopCount",
+    "file": "MemoryAllocationPatternAnalysisLargeAllocationInLoopCount.java",
+    "classification": "Memory Allocation Pattern Analysis",
+    "metric": "Large Allocation in Loop Count",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Semgrep / AST Analysis"
+  }
+]

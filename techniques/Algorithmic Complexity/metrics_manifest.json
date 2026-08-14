@@ -1,0 +1,20 @@
+[
+  {
+    "class": "ComplexityBasedPerformanceRiskCyclomaticComplexity(PerformanceHotspots)",
+    "file": "ComplexityBasedPerformanceRiskCyclomaticComplexity(PerformanceHotspots).java",
+    "classification": "Complexity-Based Performance Risk",
+    "metric": "Cyclomatic Complexity (Performance Hotspots)",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Lizard"
+  },
+  {
+    "class": "BigOComplexityReviewNestedLoopDepthCount",
+    "file": "BigOComplexityReviewNestedLoopDepthCount.java",
+    "classification": "Big-O Complexity Review",
+    "metric": "Nested Loop Depth Count",
+    "primary_tool": "CK",
+    "secondary_tool": "PMD 7.26 + Lizard",
+    "excel_primary_tool": "Radon AST / custom AST parser"
+  }
+]

@@ -1,0 +1,156 @@
+{
+  "l2_testing_type": "Performance Code (Repository)",
+  "excel_sheet": "Performance Code (Repository)",
+  "primary_tools": {
+    "CK": "0.42.0",
+    "CPD": "7.26.0",
+    "Checkstyle": "10.21.1",
+    "Git": "2.47.1",
+    "JaCoCo": "0.8.14",
+    "OWASP-Dependency-Check": "12.1.0",
+    "PIT": "1.19.6",
+    "PMD": "7.26.0",
+    "SpotBugs": "4.10.3",
+    "Static-DU-JaCoCo-composite": "0.8.14",
+    "diff-cover": "9.2.0"
+  },
+  "secondary_tools": {
+    "PMD 7.26 + Lizard": "7.26",
+    "JaCoCo 0.8.14": "0.8.14",
+    "PMD 7.26": "7.26",
+    "CPD (PMD 7.26)": "7.26",
+    "PMD 7.26 + Checkstyle": "7.26",
+    "SpotBugs 4.10.3 + FindSecBugs 1.14": "4.10.3",
+    "OWASP Dep-Check 13 / Grype": "13.0.0",
+    "JaCoCo 0.8.14 (branch proxy)": "0.8.14",
+    "PIT 1.19.6": "1.19.6",
+    "diff-cover + JaCoCo 0.8.14": "0.8.14",
+    "custom def-use (JaCoCo + AST)": "0.8.14",
+    "git / PyDriller": "2.7"
+  },
+  "enterprise_java_tools": {
+    "CK": "17.0",
+    "CPD": "8.0",
+    "Checkstyle": "21.0",
+    "Git": "8.0",
+    "JaCoCo": "8.0",
+    "OWASP-Dependency-Check": "8.0",
+    "PIT": "8.0",
+    "PMD": "8.0",
+    "SpotBugs": "11.0",
+    "Static-DU-JaCoCo-composite": "8.0",
+    "diff-cover": "8.0"
+  },
+  "technique_count": 9,
+  "metric_count": 10,
+  "techniques": {
+    "Algorithmic Complexity": [
+      {
+        "class": "ComplexityBasedPerformanceRiskCyclomaticComplexity(PerformanceHotspots)",
+        "file": "ComplexityBasedPerformanceRiskCyclomaticComplexity(PerformanceHotspots).java",
+        "classification": "Complexity-Based Performance Risk",
+        "metric": "Cyclomatic Complexity (Performance Hotspots)",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Lizard"
+      },
+      {
+        "class": "BigOComplexityReviewNestedLoopDepthCount",
+        "file": "BigOComplexityReviewNestedLoopDepthCount.java",
+        "classification": "Big-O Complexity Review",
+        "metric": "Nested Loop Depth Count",
+        "primary_tool": "CK",
+        "secondary_tool": "PMD 7.26 + Lizard",
+        "excel_primary_tool": "Radon AST / custom AST parser"
+      }
+    ],
+    "Build Performance": [
+      {
+        "class": "BuildTimeRegressionBuildDuration(seconds)",
+        "file": "BuildTimeRegressionBuildDuration(seconds).java",
+        "classification": "Build Time Regression",
+        "metric": "Build Duration (seconds)",
+        "primary_tool": "Git",
+        "secondary_tool": "git / PyDriller",
+        "excel_primary_tool": "GitHub Actions / GitLab CI/CD"
+      }
+    ],
+    "Bundle Size Analysis": [
+      {
+        "class": "UnusedDependencyDetectionUnusedImportCount",
+        "file": "UnusedDependencyDetectionUnusedImportCount.java",
+        "classification": "Unused Dependency Detection",
+        "metric": "Unused Import Count",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "pylint"
+      }
+    ],
+    "Concurrency Analysis": [
+      {
+        "class": "ThreadSafetyPatternDetectionRaceConditionRiskCount",
+        "file": "ThreadSafetyPatternDetectionRaceConditionRiskCount.java",
+        "classification": "Thread-Safety Pattern Detection",
+        "metric": "Race Condition Risk Count",
+        "primary_tool": "SpotBugs",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "Semgrep (concurrency rules)"
+      }
+    ],
+    "Database Query Analysis": [
+      {
+        "class": "N+1QueryPatternDetectionN+1QueryAntiPatternCount",
+        "file": "N+1QueryPatternDetectionN+1QueryAntiPatternCount.java",
+        "classification": "N+1 Query Pattern Detection",
+        "metric": "N+1 Query Anti-Pattern Count",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Semgrep / AST Analysis"
+      }
+    ],
+    "Dependency Graph Analysis": [
+      {
+        "class": "CircularDependencyDetectionCircularDependencyCount",
+        "file": "CircularDependencyDetectionCircularDependencyCount.java",
+        "classification": "Circular Dependency Detection",
+        "metric": "Circular Dependency Count",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "pylint import graph"
+      }
+    ],
+    "Memory Management": [
+      {
+        "class": "MemoryAllocationPatternAnalysisLargeAllocationInLoopCount",
+        "file": "MemoryAllocationPatternAnalysisLargeAllocationInLoopCount.java",
+        "classification": "Memory Allocation Pattern Analysis",
+        "metric": "Large Allocation in Loop Count",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Semgrep / AST Analysis"
+      }
+    ],
+    "Technical Debt": [
+      {
+        "class": "CodeChurnInPerformanceCriticalPathsChurnScore(PerformanceModules)",
+        "file": "CodeChurnInPerformanceCriticalPathsChurnScore(PerformanceModules).java",
+        "classification": "Code Churn in Performance-Critical Paths",
+        "metric": "Churn Score (Performance Modules)",
+        "primary_tool": "Git",
+        "secondary_tool": "git / PyDriller",
+        "excel_primary_tool": "pydriller / git log"
+      }
+    ],
+    "Test Coverage": [
+      {
+        "class": "PerformanceTestCodeCoveragePerformanceTestCoverage%",
+        "file": "PerformanceTestCodeCoveragePerformanceTestCoverage%.java",
+        "classification": "Performance Test Code Coverage",
+        "metric": "Performance Test Coverage %",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Coverage.py"
+      }
+    ]
+  }
+}

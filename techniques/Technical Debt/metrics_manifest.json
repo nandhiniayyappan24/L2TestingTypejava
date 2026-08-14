@@ -1,0 +1,11 @@
+[
+  {
+    "class": "CodeChurnInPerformanceCriticalPathsChurnScore(PerformanceModules)",
+    "file": "CodeChurnInPerformanceCriticalPathsChurnScore(PerformanceModules).java",
+    "classification": "Code Churn in Performance-Critical Paths",
+    "metric": "Churn Score (Performance Modules)",
+    "primary_tool": "Git",
+    "secondary_tool": "git / PyDriller",
+    "excel_primary_tool": "pydriller / git log"
+  }
+]

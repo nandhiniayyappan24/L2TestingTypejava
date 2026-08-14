@@ -1,0 +1,11 @@
+[
+  {
+    "class": "N+1QueryPatternDetectionN+1QueryAntiPatternCount",
+    "file": "N+1QueryPatternDetectionN+1QueryAntiPatternCount.java",
+    "classification": "N+1 Query Pattern Detection",
+    "metric": "N+1 Query Anti-Pattern Count",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Semgrep / AST Analysis"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "class": "UnusedDependencyDetectionUnusedImportCount",
+    "file": "UnusedDependencyDetectionUnusedImportCount.java",
+    "classification": "Unused Dependency Detection",
+    "metric": "Unused Import Count",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "pylint"
+  }
+]

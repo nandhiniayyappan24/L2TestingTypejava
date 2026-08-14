@@ -1,0 +1,11 @@
+[
+  {
+    "class": "BuildTimeRegressionBuildDuration(seconds)",
+    "file": "BuildTimeRegressionBuildDuration(seconds).java",
+    "classification": "Build Time Regression",
+    "metric": "Build Duration (seconds)",
+    "primary_tool": "Git",
+    "secondary_tool": "git / PyDriller",
+    "excel_primary_tool": "GitHub Actions / GitLab CI/CD"
+  }
+]

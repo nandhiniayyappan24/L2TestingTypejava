@@ -1,0 +1,11 @@
+[
+  {
+    "class": "CircularDependencyDetectionCircularDependencyCount",
+    "file": "CircularDependencyDetectionCircularDependencyCount.java",
+    "classification": "Circular Dependency Detection",
+    "metric": "Circular Dependency Count",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "pylint import graph"
+  }
+]
