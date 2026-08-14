@@ -1,0 +1,11 @@
+[
+  {
+    "class": "RateLimitEnforcementTestingAPIsWithoutRateLimitingCount",
+    "file": "RateLimitEnforcementTestingAPIsWithoutRateLimitingCount.java",
+    "classification": "Rate Limit Enforcement Testing",
+    "metric": "APIs Without Rate Limiting Count",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Postman / Newman"
+  }
+]

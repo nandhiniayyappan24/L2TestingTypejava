@@ -1,0 +1,11 @@
+[
+  {
+    "class": "BrokenAccessControlTestingUnauthorizedAccessCount",
+    "file": "BrokenAccessControlTestingUnauthorizedAccessCount.java",
+    "classification": "Broken Access Control Testing",
+    "metric": "Unauthorized Access Count",
+    "primary_tool": "SpotBugs",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "OWASP ZAP"
+  }
+]

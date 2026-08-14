@@ -1,0 +1,20 @@
+[
+  {
+    "class": "SecurityHeaderValidationMissingSecurityHeaderCount",
+    "file": "SecurityHeaderValidationMissingSecurityHeaderCount.java",
+    "classification": "Security Header Validation",
+    "metric": "Missing Security Header Count",
+    "primary_tool": "SpotBugs",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "OWASP ZAP"
+  },
+  {
+    "class": "TLSConfigurationTestingWeakTLSConfigCount",
+    "file": "TLSConfigurationTestingWeakTLSConfigCount.java",
+    "classification": "TLS Configuration Testing",
+    "metric": "Weak TLS Config Count",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26 + Checkstyle",
+    "excel_primary_tool": "testssl.sh (OSS)"
+  }
+]

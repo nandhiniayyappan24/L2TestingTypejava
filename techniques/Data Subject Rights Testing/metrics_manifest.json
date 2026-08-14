@@ -1,0 +1,11 @@
+[
+  {
+    "class": "RightToErasureTestingDataDeletionVerificationRate",
+    "file": "RightToErasureTestingDataDeletionVerificationRate.java",
+    "classification": "Right-to-Erasure Testing",
+    "metric": "Data Deletion Verification Rate",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Postman"
+  }
+]

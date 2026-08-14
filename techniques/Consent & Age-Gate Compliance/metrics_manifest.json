@@ -1,0 +1,11 @@
+[
+  {
+    "class": "COPPAAgeVerificationTestingAgeGateBypassCount",
+    "file": "COPPAAgeVerificationTestingAgeGateBypassCount.java",
+    "classification": "COPPA Age Verification Testing",
+    "metric": "Age-Gate Bypass Count",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Playwright"
+  }
+]

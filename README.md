@@ -1,36 +1,89 @@
-# L2TestingTypejava
+# Security URL (API Service)
 
-Java metric fixture repository. Each branch is an isolated L2 Testing Type (or sheet-category) Maven project.
+Java Maven project for L2 metric fixtures (tool versions from `Final_Enterprise_Mapping_Matrix 1.xlsx`).
 
-## Tool versions
+## Project layout
 
-Primary and secondary tool versions are sourced from:
-- `Final_Enterprise_Mapping_Matrix 1.xlsx` (Java sheet)
-- `Alternative_Tools_Enterprise_Mapping_Matrix.xlsx` (Java sheet)
-
-## Branches
-
-- `Code-Quality-Auditing` — Code Quality Auditing (White Box)
-- `Control-Flow-Testing` — Control Flow Testing (White Box)
-- `Data-Flow-Testing` — Data Flow Testing (White Box)
-- `Development-Process-Analysis` — Development Process Analysis (White Box)
-- `Mutation-Testing` — Mutation Testing (White Box)
-- `Readability--Maintainability` — Readability / Maintainability (White Box)
-- `Security-White-box-Testing` — Security White-box Testing (White Box)
-- `Static-Code-Analysis` — Static Code Analysis (White Box)
-- `Structural-Analysis` — Structural Analysis (White Box)
-- `Test-RegressionCoverage-Analysis` — Test Regression/Coverage Analysis (White Box)
-- `Security-Code-Repository` — Security Code (Repository)
-- `Security-URL-API-Service` — Security URL (API Service)
-- `Compliance-URL-API-Service` — Compliance URL (API Service)
-- `Performance-URL-API-Service` — Performance URL (API Service)
-- `Performance-Code-Repository` — Performance Code (Repository)
-- `Compliance-Code-Repository` — Compliance Code (Repository)
-
-## Build
-
-```bash
-mvn test
-# or
-./scripts/build.sh
 ```
+techniques/<L3 Technique Name>/   # one folder per L3 Technique
+  *.java                          # metric fixture classes
+  metrics_manifest.json
+pom.xml                           # Maven build with CK/PMD/CPD/JaCoCo/etc.
+src/test/java/MetricModuleTest.java
+scripts/build.ps1 | build.sh
+metrics_mapping.json
+```
+
+**13 techniques**, **17 metrics**.
+
+## Primary tools (Java)
+
+- **CK**: 17.0
+- **CPD**: 8.0
+- **Checkstyle**: 21.0
+- **Git**: 8.0
+- **JaCoCo**: 8.0
+- **OWASP-Dependency-Check**: 8.0
+- **PIT**: 8.0
+- **PMD**: 8.0
+- **SpotBugs**: 11.0
+- **Static-DU-JaCoCo-composite**: 8.0
+- **diff-cover**: 8.0
+
+## Techniques
+
+### API Endpoint Validation (`techniques/API Endpoint Validation/`)
+
+- **Unauthenticated Endpoint Testing** → Unauthenticated API Endpoint Count (`SpotBugs` / `SpotBugs 4.10.3 + FindSecBugs 1.14`)
+
+### Audit Evidence Completeness (`techniques/Audit Evidence Completeness/`)
+
+- **SOC 2 Evidence Collection Rate** → Evidence Collection Rate % (`Checkstyle` / `PMD 7.26 + Checkstyle`)
+
+### Authentication & Authorization Testing (`techniques/Authentication & Authorization Testing/`)
+
+- **Broken Access Control Testing** → Unauthorized Access Count (`SpotBugs` / `SpotBugs 4.10.3 + FindSecBugs 1.14`)
+
+### Authorization Testing (`techniques/Authorization Testing/`)
+
+- **BOLA / IDOR Testing** → BOLA Finding Count (`SpotBugs` / `SpotBugs 4.10.3 + FindSecBugs 1.14`)
+
+### Change Management Testing (`techniques/Change Management Testing/`)
+
+- **Change Control Verification** → Unreviewed Change Count (`Git` / `git / PyDriller`)
+
+### Consent & Age-Gate Compliance (`techniques/Consent & Age-Gate Compliance/`)
+
+- **COPPA Age Verification Testing** → Age-Gate Bypass Count (`JaCoCo` / `JaCoCo 0.8.14`)
+
+### DAST — Dynamic Application Security Testing (`techniques/DAST — Dynamic Application Security Testing/`)
+
+- **OWASP Top 10 Vulnerability Scan** → OWASP High/Critical Finding Count (`SpotBugs` / `SpotBugs 4.10.3 + FindSecBugs 1.14`)
+- **SQL Injection Testing** → SQLi Vulnerability Count (`SpotBugs` / `SpotBugs 4.10.3 + FindSecBugs 1.14`)
+- **XSS Testing** → XSS Vulnerability Count (`SpotBugs` / `SpotBugs 4.10.3 + FindSecBugs 1.14`)
+- **Server-Side Request Forgery (SSRF) Testing** → SSRF Vulnerability Count (`SpotBugs` / `SpotBugs 4.10.3 + FindSecBugs 1.14`)
+
+### Data Subject Rights Testing (`techniques/Data Subject Rights Testing/`)
+
+- **Right-to-Erasure Testing** → Data Deletion Verification Rate (`PMD` / `PMD 7.26`)
+
+### PII in API Responses (`techniques/PII in API Responses/`)
+
+- **PII Exposure in Live Responses** → PII in API Response Count (`SpotBugs` / `SpotBugs 4.10.3 + FindSecBugs 1.14`)
+
+### Payment Data Security (`techniques/Payment Data Security/`)
+
+- **Cardholder Data Exposure Scan** → CHD Exposure Finding Count (`SpotBugs` / `SpotBugs 4.10.3 + FindSecBugs 1.14`)
+
+### Rate Limiting Compliance (`techniques/Rate Limiting Compliance/`)
+
+- **Rate Limit Enforcement Testing** → APIs Without Rate Limiting Count (`PMD` / `PMD 7.26`)
+
+### Session Management Testing (`techniques/Session Management Testing/`)
+
+- **Session Timeout Compliance** → Session Timeout Compliance Rate (`PMD` / `PMD 7.26`)
+
+### Transport Security (`techniques/Transport Security/`)
+
+- **Security Header Validation** → Missing Security Header Count (`SpotBugs` / `SpotBugs 4.10.3 + FindSecBugs 1.14`)
+- **TLS Configuration Testing** → Weak TLS Config Count (`Checkstyle` / `PMD 7.26 + Checkstyle`)

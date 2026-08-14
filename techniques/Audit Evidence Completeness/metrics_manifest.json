@@ -1,0 +1,11 @@
+[
+  {
+    "class": "SOC2EvidenceCollectionRateEvidenceCollectionRate%",
+    "file": "SOC2EvidenceCollectionRateEvidenceCollectionRate%.java",
+    "classification": "SOC 2 Evidence Collection Rate",
+    "metric": "Evidence Collection Rate %",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26 + Checkstyle",
+    "excel_primary_tool": "Drata"
+  }
+]

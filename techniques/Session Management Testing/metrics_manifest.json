@@ -1,0 +1,11 @@
+[
+  {
+    "class": "SessionTimeoutComplianceSessionTimeoutComplianceRate",
+    "file": "SessionTimeoutComplianceSessionTimeoutComplianceRate.java",
+    "classification": "Session Timeout Compliance",
+    "metric": "Session Timeout Compliance Rate",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Postman / Playwright"
+  }
+]

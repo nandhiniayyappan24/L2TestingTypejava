@@ -1,0 +1,38 @@
+[
+  {
+    "class": "OWASPTop10VulnerabilityScanOWASPHighCriticalFindingCount",
+    "file": "OWASPTop10VulnerabilityScanOWASPHighCriticalFindingCount.java",
+    "classification": "OWASP Top 10 Vulnerability Scan",
+    "metric": "OWASP High/Critical Finding Count",
+    "primary_tool": "SpotBugs",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "OWASP ZAP"
+  },
+  {
+    "class": "SQLInjectionTestingSQLiVulnerabilityCount",
+    "file": "SQLInjectionTestingSQLiVulnerabilityCount.java",
+    "classification": "SQL Injection Testing",
+    "metric": "SQLi Vulnerability Count",
+    "primary_tool": "SpotBugs",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "OWASP ZAP"
+  },
+  {
+    "class": "XSSTestingXSSVulnerabilityCount",
+    "file": "XSSTestingXSSVulnerabilityCount.java",
+    "classification": "XSS Testing",
+    "metric": "XSS Vulnerability Count",
+    "primary_tool": "SpotBugs",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "OWASP ZAP"
+  },
+  {
+    "class": "ServerSideRequestForgery(SSRF)TestingSSRFVulnerabilityCount",
+    "file": "ServerSideRequestForgery(SSRF)TestingSSRFVulnerabilityCount.java",
+    "classification": "Server-Side Request Forgery (SSRF) Testing",
+    "metric": "SSRF Vulnerability Count",
+    "primary_tool": "SpotBugs",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "OWASP ZAP"
+  }
+]

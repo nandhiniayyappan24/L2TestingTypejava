@@ -1,0 +1,11 @@
+[
+  {
+    "class": "UnauthenticatedEndpointTestingUnauthenticatedAPIEndpointCount",
+    "file": "UnauthenticatedEndpointTestingUnauthenticatedAPIEndpointCount.java",
+    "classification": "Unauthenticated Endpoint Testing",
+    "metric": "Unauthenticated API Endpoint Count",
+    "primary_tool": "SpotBugs",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "OWASP ZAP / 42Crunch"
+  }
+]
