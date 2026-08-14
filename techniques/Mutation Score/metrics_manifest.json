@@ -1,0 +1,38 @@
+[
+  {
+    "class": "FaultDetectionCapabilityLogicErrorSensitivity",
+    "file": "FaultDetectionCapabilityLogicErrorSensitivity.java",
+    "classification": "Fault Detection Capability",
+    "metric": "Logic Error Sensitivity",
+    "primary_tool": "PIT",
+    "secondary_tool": "PIT 1.19.6",
+    "excel_primary_tool": "PIT"
+  },
+  {
+    "class": "TestCoverageQualityValidationTestRigorAssessment",
+    "file": "TestCoverageQualityValidationTestRigorAssessment.java",
+    "classification": "Test Coverage Quality Validation",
+    "metric": "Test Rigor Assessment",
+    "primary_tool": "PIT",
+    "secondary_tool": "PIT 1.19.6",
+    "excel_primary_tool": "PIT"
+  },
+  {
+    "class": "TestCaseImprovementIdentificationWeakSpotLocalization",
+    "file": "TestCaseImprovementIdentificationWeakSpotLocalization.java",
+    "classification": "Test Case Improvement Identification",
+    "metric": "Weak Spot Localization",
+    "primary_tool": "PIT",
+    "secondary_tool": "PIT 1.19.6",
+    "excel_primary_tool": "PIT"
+  },
+  {
+    "class": "EdgeCaseDetectionBoundaryMutantAnalysis",
+    "file": "EdgeCaseDetectionBoundaryMutantAnalysis.java",
+    "classification": "Edge Case Detection",
+    "metric": "Boundary Mutant Analysis",
+    "primary_tool": "PIT",
+    "secondary_tool": "PIT 1.19.6",
+    "excel_primary_tool": "PIT"
+  }
+]
