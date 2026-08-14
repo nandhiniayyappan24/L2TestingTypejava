@@ -1,0 +1,187 @@
+{
+  "l2_testing_type": "Security White-box Testing",
+  "excel_sheet": "White Box",
+  "primary_tools": {
+    "CK": "0.42.0",
+    "CPD": "7.26.0",
+    "Checkstyle": "10.21.1",
+    "Git": "2.47.1",
+    "JaCoCo": "0.8.14",
+    "OWASP-Dependency-Check": "12.1.0",
+    "PIT": "1.19.6",
+    "PMD": "7.26.0",
+    "SpotBugs": "4.10.3",
+    "Static-DU-JaCoCo-composite": "0.8.14",
+    "diff-cover": "9.2.0"
+  },
+  "secondary_tools": {
+    "PMD 7.26 + Lizard": "7.26",
+    "JaCoCo 0.8.14": "0.8.14",
+    "PMD 7.26": "7.26",
+    "CPD (PMD 7.26)": "7.26",
+    "PMD 7.26 + Checkstyle": "7.26",
+    "SpotBugs 4.10.3 + FindSecBugs 1.14": "4.10.3",
+    "OWASP Dep-Check 13 / Grype": "13.0.0",
+    "JaCoCo 0.8.14 (branch proxy)": "0.8.14",
+    "PIT 1.19.6": "1.19.6",
+    "diff-cover + JaCoCo 0.8.14": "0.8.14",
+    "custom def-use (JaCoCo + AST)": "0.8.14",
+    "git / PyDriller": "2.7"
+  },
+  "enterprise_java_tools": {
+    "CK": "17.0",
+    "CPD": "8.0",
+    "Checkstyle": "21.0",
+    "Git": "8.0",
+    "JaCoCo": "8.0",
+    "OWASP-Dependency-Check": "8.0",
+    "PIT": "8.0",
+    "PMD": "8.0",
+    "SpotBugs": "11.0",
+    "Static-DU-JaCoCo-composite": "8.0",
+    "diff-cover": "8.0"
+  },
+  "technique_count": 2,
+  "metric_count": 15,
+  "techniques": {
+    "Dependency Risk (SCA)": [
+      {
+        "class": "TransitiveDependencyAnalysisHiddenRelationshipMapping",
+        "file": "TransitiveDependencyAnalysisHiddenRelationshipMapping.java",
+        "classification": "Transitive Dependency Analysis",
+        "metric": "Hidden Relationship Mapping",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.4"
+      },
+      {
+        "class": "LicenseComplianceTestingLegalRiskValidation",
+        "file": "LicenseComplianceTestingLegalRiskValidation.java",
+        "classification": "License Compliance Testing",
+        "metric": "Legal Risk Validation",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.5"
+      },
+      {
+        "class": "SupplyChainSecurityAnalysisTrustIntegrityVerification",
+        "file": "SupplyChainSecurityAnalysisTrustIntegrityVerification.java",
+        "classification": "Supply Chain Security Analysis",
+        "metric": "Trust Integrity Verification",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.6"
+      },
+      {
+        "class": "DependencyHealthMonitoringCommunityVitalityTracking",
+        "file": "DependencyHealthMonitoringCommunityVitalityTracking.java",
+        "classification": "Dependency Health Monitoring",
+        "metric": "Community Vitality Tracking",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.7"
+      },
+      {
+        "class": "RiskPrioritizationMitigationEffortRanking",
+        "file": "RiskPrioritizationMitigationEffortRanking.java",
+        "classification": "Risk Prioritization",
+        "metric": "Mitigation Effort Ranking",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.8"
+      },
+      {
+        "class": "ContinuousDependencyMonitoringRealTimeAlerting",
+        "file": "ContinuousDependencyMonitoringRealTimeAlerting.java",
+        "classification": "Continuous Dependency Monitoring",
+        "metric": "Real-Time Alerting",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.9"
+      },
+      {
+        "class": "VulnerabilityDependencyDetectionKnownCVECount",
+        "file": "VulnerabilityDependencyDetectionKnownCVECount.java",
+        "classification": "Vulnerability Dependency Detection",
+        "metric": "Known CVE Count",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.10"
+      },
+      {
+        "class": "OutdatedDependencyDetectionVersionLagAssessment",
+        "file": "OutdatedDependencyDetectionVersionLagAssessment.java",
+        "classification": "Outdated Dependency Detection",
+        "metric": "Version Lag Assessment",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.11"
+      }
+    ],
+    "Static Vulnerabilities (SAST)": [
+      {
+        "class": "SecureCodingValidationBestPracticeCompliance",
+        "file": "SecureCodingValidationBestPracticeCompliance.java",
+        "classification": "Secure Coding Validation",
+        "metric": "Best Practice Compliance",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "spotbugs"
+      },
+      {
+        "class": "InputValidationTestingEntryPointSanitization",
+        "file": "InputValidationTestingEntryPointSanitization.java",
+        "classification": "Input Validation Testing",
+        "metric": "Entry Point Sanitization",
+        "primary_tool": "PMD",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "spotbugs"
+      },
+      {
+        "class": "DataFlowSecurityAnalysisSensitiveInformationTracking",
+        "file": "DataFlowSecurityAnalysisSensitiveInformationTracking.java",
+        "classification": "Data Flow Security Analysis",
+        "metric": "Sensitive Information Tracking",
+        "primary_tool": "PMD",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "spotbugs"
+      },
+      {
+        "class": "Authentication&AuthorizationWeaknessDetectionAccessControlVerification",
+        "file": "Authentication&AuthorizationWeaknessDetectionAccessControlVerification.java",
+        "classification": "Authentication & Authorization Weakness Detection",
+        "metric": "Access Control Verification",
+        "primary_tool": "PMD",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "spotbugs"
+      },
+      {
+        "class": "Dependency&LibraryVulnerabilityDetectionSupplyChainSecurity",
+        "file": "Dependency&LibraryVulnerabilityDetectionSupplyChainSecurity.java",
+        "classification": "Dependency & Library Vulnerability Detection",
+        "metric": "Supply Chain Security",
+        "primary_tool": "SpotBugs",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "spotbugs"
+      },
+      {
+        "class": "Compliance&SecurityStandardValidationRegulatoryAlignment",
+        "file": "Compliance&SecurityStandardValidationRegulatoryAlignment.java",
+        "classification": "Compliance & Security Standard Validation",
+        "metric": "Regulatory Alignment",
+        "primary_tool": "PMD",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "spotbugs"
+      },
+      {
+        "class": "SecurityVulnerabilityDetectionExploitSurfaceIdentification",
+        "file": "SecurityVulnerabilityDetectionExploitSurfaceIdentification.java",
+        "classification": "Security Vulnerability Detection",
+        "metric": "Exploit Surface Identification",
+        "primary_tool": "PMD",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "spotbugs"
+      }
+    ]
+  }
+}

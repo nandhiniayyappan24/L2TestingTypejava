@@ -1,0 +1,65 @@
+[
+  {
+    "class": "SecureCodingValidationBestPracticeCompliance",
+    "file": "SecureCodingValidationBestPracticeCompliance.java",
+    "classification": "Secure Coding Validation",
+    "metric": "Best Practice Compliance",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "spotbugs"
+  },
+  {
+    "class": "InputValidationTestingEntryPointSanitization",
+    "file": "InputValidationTestingEntryPointSanitization.java",
+    "classification": "Input Validation Testing",
+    "metric": "Entry Point Sanitization",
+    "primary_tool": "PMD",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "spotbugs"
+  },
+  {
+    "class": "DataFlowSecurityAnalysisSensitiveInformationTracking",
+    "file": "DataFlowSecurityAnalysisSensitiveInformationTracking.java",
+    "classification": "Data Flow Security Analysis",
+    "metric": "Sensitive Information Tracking",
+    "primary_tool": "PMD",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "spotbugs"
+  },
+  {
+    "class": "Authentication&AuthorizationWeaknessDetectionAccessControlVerification",
+    "file": "Authentication&AuthorizationWeaknessDetectionAccessControlVerification.java",
+    "classification": "Authentication & Authorization Weakness Detection",
+    "metric": "Access Control Verification",
+    "primary_tool": "PMD",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "spotbugs"
+  },
+  {
+    "class": "Dependency&LibraryVulnerabilityDetectionSupplyChainSecurity",
+    "file": "Dependency&LibraryVulnerabilityDetectionSupplyChainSecurity.java",
+    "classification": "Dependency & Library Vulnerability Detection",
+    "metric": "Supply Chain Security",
+    "primary_tool": "SpotBugs",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "spotbugs"
+  },
+  {
+    "class": "Compliance&SecurityStandardValidationRegulatoryAlignment",
+    "file": "Compliance&SecurityStandardValidationRegulatoryAlignment.java",
+    "classification": "Compliance & Security Standard Validation",
+    "metric": "Regulatory Alignment",
+    "primary_tool": "PMD",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "spotbugs"
+  },
+  {
+    "class": "SecurityVulnerabilityDetectionExploitSurfaceIdentification",
+    "file": "SecurityVulnerabilityDetectionExploitSurfaceIdentification.java",
+    "classification": "Security Vulnerability Detection",
+    "metric": "Exploit Surface Identification",
+    "primary_tool": "PMD",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "spotbugs"
+  }
+]

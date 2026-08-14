@@ -1,0 +1,74 @@
+[
+  {
+    "class": "TransitiveDependencyAnalysisHiddenRelationshipMapping",
+    "file": "TransitiveDependencyAnalysisHiddenRelationshipMapping.java",
+    "classification": "Transitive Dependency Analysis",
+    "metric": "Hidden Relationship Mapping",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.4"
+  },
+  {
+    "class": "LicenseComplianceTestingLegalRiskValidation",
+    "file": "LicenseComplianceTestingLegalRiskValidation.java",
+    "classification": "License Compliance Testing",
+    "metric": "Legal Risk Validation",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.5"
+  },
+  {
+    "class": "SupplyChainSecurityAnalysisTrustIntegrityVerification",
+    "file": "SupplyChainSecurityAnalysisTrustIntegrityVerification.java",
+    "classification": "Supply Chain Security Analysis",
+    "metric": "Trust Integrity Verification",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.6"
+  },
+  {
+    "class": "DependencyHealthMonitoringCommunityVitalityTracking",
+    "file": "DependencyHealthMonitoringCommunityVitalityTracking.java",
+    "classification": "Dependency Health Monitoring",
+    "metric": "Community Vitality Tracking",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.7"
+  },
+  {
+    "class": "RiskPrioritizationMitigationEffortRanking",
+    "file": "RiskPrioritizationMitigationEffortRanking.java",
+    "classification": "Risk Prioritization",
+    "metric": "Mitigation Effort Ranking",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.8"
+  },
+  {
+    "class": "ContinuousDependencyMonitoringRealTimeAlerting",
+    "file": "ContinuousDependencyMonitoringRealTimeAlerting.java",
+    "classification": "Continuous Dependency Monitoring",
+    "metric": "Real-Time Alerting",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.9"
+  },
+  {
+    "class": "VulnerabilityDependencyDetectionKnownCVECount",
+    "file": "VulnerabilityDependencyDetectionKnownCVECount.java",
+    "classification": "Vulnerability Dependency Detection",
+    "metric": "Known CVE Count",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.10"
+  },
+  {
+    "class": "OutdatedDependencyDetectionVersionLagAssessment",
+    "file": "OutdatedDependencyDetectionVersionLagAssessment.java",
+    "classification": "Outdated Dependency Detection",
+    "metric": "Version Lag Assessment",
+    "primary_tool": "PMD",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "OWASP\nDependency-\nCheck\n10.0.11"
+  }
+]
