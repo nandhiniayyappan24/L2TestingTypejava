@@ -1,0 +1,231 @@
+{
+  "l2_testing_type": "Compliance URL (API Service)",
+  "excel_sheet": "Compliance URL (API Service)",
+  "primary_tools": {
+    "CK": "0.42.0",
+    "CPD": "7.26.0",
+    "Checkstyle": "10.21.1",
+    "Git": "2.47.1",
+    "JaCoCo": "0.8.14",
+    "OWASP-Dependency-Check": "12.1.0",
+    "PIT": "1.19.6",
+    "PMD": "7.26.0",
+    "SpotBugs": "4.10.3",
+    "Static-DU-JaCoCo-composite": "0.8.14",
+    "diff-cover": "9.2.0"
+  },
+  "secondary_tools": {
+    "PMD 7.26 + Lizard": "7.26",
+    "JaCoCo 0.8.14": "0.8.14",
+    "PMD 7.26": "7.26",
+    "CPD (PMD 7.26)": "7.26",
+    "PMD 7.26 + Checkstyle": "7.26",
+    "SpotBugs 4.10.3 + FindSecBugs 1.14": "4.10.3",
+    "OWASP Dep-Check 13 / Grype": "13.0.0",
+    "JaCoCo 0.8.14 (branch proxy)": "0.8.14",
+    "PIT 1.19.6": "1.19.6",
+    "diff-cover + JaCoCo 0.8.14": "0.8.14",
+    "custom def-use (JaCoCo + AST)": "0.8.14",
+    "git / PyDriller": "2.7"
+  },
+  "enterprise_java_tools": {
+    "CK": "17.0",
+    "CPD": "8.0",
+    "Checkstyle": "21.0",
+    "Git": "8.0",
+    "JaCoCo": "8.0",
+    "OWASP-Dependency-Check": "8.0",
+    "PIT": "8.0",
+    "PMD": "8.0",
+    "SpotBugs": "11.0",
+    "Static-DU-JaCoCo-composite": "8.0",
+    "diff-cover": "8.0"
+  },
+  "technique_count": 15,
+  "metric_count": 17,
+  "techniques": {
+    "API Endpoint Validation": [
+      {
+        "class": "UnauthenticatedEndpointTestingUnauthenticatedAPIEndpointCount",
+        "file": "UnauthenticatedEndpointTestingUnauthenticatedAPIEndpointCount.java",
+        "classification": "Unauthenticated Endpoint Testing",
+        "metric": "Unauthenticated API Endpoint Count",
+        "primary_tool": "SpotBugs",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "OWASP ZAP / 42Crunch"
+      }
+    ],
+    "Audit Evidence Completeness": [
+      {
+        "class": "SOC2EvidenceCollectionRateEvidenceCollectionRate%",
+        "file": "SOC2EvidenceCollectionRateEvidenceCollectionRate%.java",
+        "classification": "SOC 2 Evidence Collection Rate",
+        "metric": "Evidence Collection Rate %",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26 + Checkstyle",
+        "excel_primary_tool": "Drata"
+      }
+    ],
+    "Authentication & Authorization Testing": [
+      {
+        "class": "BrokenAccessControlTestingUnauthorizedAccessCount",
+        "file": "BrokenAccessControlTestingUnauthorizedAccessCount.java",
+        "classification": "Broken Access Control Testing",
+        "metric": "Unauthorized Access Count",
+        "primary_tool": "SpotBugs",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "ZAP Attack Proxy (OWASP)"
+      }
+    ],
+    "Authorization Testing": [
+      {
+        "class": "BOLAIDORTestingBOLAFindingCount",
+        "file": "BOLAIDORTestingBOLAFindingCount.java",
+        "classification": "BOLA / IDOR Testing",
+        "metric": "BOLA Finding Count",
+        "primary_tool": "SpotBugs",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "Postman / ZAP"
+      }
+    ],
+    "Change Management Testing": [
+      {
+        "class": "ChangeControlVerificationUnreviewedChangeCount",
+        "file": "ChangeControlVerificationUnreviewedChangeCount.java",
+        "classification": "Change Control Verification",
+        "metric": "Unreviewed Change Count",
+        "primary_tool": "Git",
+        "secondary_tool": "git / PyDriller",
+        "excel_primary_tool": "GitHub (branch protection API)"
+      }
+    ],
+    "Consent & Age-Gate Compliance": [
+      {
+        "class": "COPPAAgeVerificationTestingAgeGateBypassCount",
+        "file": "COPPAAgeVerificationTestingAgeGateBypassCount.java",
+        "classification": "COPPA Age Verification Testing",
+        "metric": "Age-Gate Bypass Count",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Playwright"
+      }
+    ],
+    "Cookie & Consent Testing": [
+      {
+        "class": "CookieConsentComplianceNonConsentedTrackerCount",
+        "file": "CookieConsentComplianceNonConsentedTrackerCount.java",
+        "classification": "Cookie Consent Compliance",
+        "metric": "Non-Consented Tracker Count",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26 + Checkstyle",
+        "excel_primary_tool": "OneTrust Cookie Consent"
+      }
+    ],
+    "DAST \u2014 Dynamic Application Security Testing": [
+      {
+        "class": "OWASPTop10VulnerabilityScanOWASPHighCriticalFindingCount",
+        "file": "OWASPTop10VulnerabilityScanOWASPHighCriticalFindingCount.java",
+        "classification": "OWASP Top 10 Vulnerability Scan",
+        "metric": "OWASP High/Critical Finding Count",
+        "primary_tool": "SpotBugs",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "ZAP Attack Proxy (OWASP)"
+      },
+      {
+        "class": "SQLInjectionTestingSQLiVulnerabilityCount",
+        "file": "SQLInjectionTestingSQLiVulnerabilityCount.java",
+        "classification": "SQL Injection Testing",
+        "metric": "SQLi Vulnerability Count",
+        "primary_tool": "SpotBugs",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "ZAP Attack Proxy (OWASP)"
+      },
+      {
+        "class": "XSSTestingXSSVulnerabilityCount",
+        "file": "XSSTestingXSSVulnerabilityCount.java",
+        "classification": "XSS Testing",
+        "metric": "XSS Vulnerability Count",
+        "primary_tool": "SpotBugs",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "ZAP Attack Proxy (OWASP)"
+      }
+    ],
+    "Data Subject Rights Testing": [
+      {
+        "class": "RightToErasureTestingDataDeletionVerificationRate",
+        "file": "RightToErasureTestingDataDeletionVerificationRate.java",
+        "classification": "Right-to-Erasure Testing",
+        "metric": "Data Deletion Verification Rate",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Postman"
+      }
+    ],
+    "PII in API Responses": [
+      {
+        "class": "PIIExposureInLiveResponsesPIIInAPIResponseCount",
+        "file": "PIIExposureInLiveResponsesPIIInAPIResponseCount.java",
+        "classification": "PII Exposure in Live Responses",
+        "metric": "PII in API Response Count",
+        "primary_tool": "SpotBugs",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "Presidio + mitmproxy"
+      }
+    ],
+    "Payment Data Security": [
+      {
+        "class": "CardholderDataExposureScanCHDExposureFindingCount",
+        "file": "CardholderDataExposureScanCHDExposureFindingCount.java",
+        "classification": "Cardholder Data Exposure Scan",
+        "metric": "CHD Exposure Finding Count",
+        "primary_tool": "SpotBugs",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "OWASP ZAP"
+      }
+    ],
+    "Rate Limiting Compliance": [
+      {
+        "class": "RateLimitEnforcementTestingAPIsWithoutRateLimitingCount",
+        "file": "RateLimitEnforcementTestingAPIsWithoutRateLimitingCount.java",
+        "classification": "Rate Limit Enforcement Testing",
+        "metric": "APIs Without Rate Limiting Count",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Postman / Newman"
+      }
+    ],
+    "Session Management Testing": [
+      {
+        "class": "SessionTimeoutComplianceSessionTimeoutComplianceRate",
+        "file": "SessionTimeoutComplianceSessionTimeoutComplianceRate.java",
+        "classification": "Session Timeout Compliance",
+        "metric": "Session Timeout Compliance Rate",
+        "primary_tool": "PMD",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Postman / Playwright"
+      }
+    ],
+    "TLS/Encryption Compliance": [
+      {
+        "class": "TLSConfigurationTestingWeakTLSConfigCount",
+        "file": "TLSConfigurationTestingWeakTLSConfigCount.java",
+        "classification": "TLS Configuration Testing",
+        "metric": "Weak TLS Config Count",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26 + Checkstyle",
+        "excel_primary_tool": "testssl.sh (OSS)"
+      }
+    ],
+    "Transport Security": [
+      {
+        "class": "SecurityHeaderValidationMissingSecurityHeaderCount",
+        "file": "SecurityHeaderValidationMissingSecurityHeaderCount.java",
+        "classification": "Security Header Validation",
+        "metric": "Missing Security Header Count",
+        "primary_tool": "SpotBugs",
+        "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+        "excel_primary_tool": "OWASP ZAP"
+      }
+    ]
+  }
+}

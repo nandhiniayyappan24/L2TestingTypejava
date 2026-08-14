@@ -1,0 +1,11 @@
+[
+  {
+    "class": "TLSConfigurationTestingWeakTLSConfigCount",
+    "file": "TLSConfigurationTestingWeakTLSConfigCount.java",
+    "classification": "TLS Configuration Testing",
+    "metric": "Weak TLS Config Count",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26 + Checkstyle",
+    "excel_primary_tool": "testssl.sh (OSS)"
+  }
+]

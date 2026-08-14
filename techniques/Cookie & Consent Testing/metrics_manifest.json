@@ -1,0 +1,11 @@
+[
+  {
+    "class": "CookieConsentComplianceNonConsentedTrackerCount",
+    "file": "CookieConsentComplianceNonConsentedTrackerCount.java",
+    "classification": "Cookie Consent Compliance",
+    "metric": "Non-Consented Tracker Count",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26 + Checkstyle",
+    "excel_primary_tool": "OneTrust Cookie Consent"
+  }
+]

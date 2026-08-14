@@ -1,0 +1,11 @@
+[
+  {
+    "class": "PIIExposureInLiveResponsesPIIInAPIResponseCount",
+    "file": "PIIExposureInLiveResponsesPIIInAPIResponseCount.java",
+    "classification": "PII Exposure in Live Responses",
+    "metric": "PII in API Response Count",
+    "primary_tool": "SpotBugs",
+    "secondary_tool": "SpotBugs 4.10.3 + FindSecBugs 1.14",
+    "excel_primary_tool": "Presidio + mitmproxy"
+  }
+]
