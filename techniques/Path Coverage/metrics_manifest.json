@@ -1,0 +1,92 @@
+[
+  {
+    "class": "PathExecutionTrackingRetrievingData.WaitAFewSecondsAndTryToCutOrCopyAgain.",
+    "file": "PathExecutionTrackingRetrievingData.WaitAFewSecondsAndTryToCutOrCopyAgain..java",
+    "classification": "Path Execution Tracking",
+    "metric": "Retrieving data. Wait a few seconds and try to cut or copy again.",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Jacoco"
+  },
+  {
+    "class": "CompleteCoveragePathVerificationFullLogicValidation",
+    "file": "CompleteCoveragePathVerificationFullLogicValidation.java",
+    "classification": "Complete Coverage Path Verification",
+    "metric": "Full Logic Validation",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Jacoco"
+  },
+  {
+    "class": "PartialPathCoverageDetectionGapIdentification",
+    "file": "PartialPathCoverageDetectionGapIdentification.java",
+    "classification": "Partial Path Coverage Detection",
+    "metric": "Gap Identification",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Jacoco"
+  },
+  {
+    "class": "NestedConditionPathTestingDeepLogicProbing",
+    "file": "NestedConditionPathTestingDeepLogicProbing.java",
+    "classification": "Nested Condition Path Testing",
+    "metric": "Deep Logic Probing",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Jacoco"
+  },
+  {
+    "class": "LoopPathDetectionIterativeRouteAnalysis",
+    "file": "LoopPathDetectionIterativeRouteAnalysis.java",
+    "classification": "Loop Path Detection",
+    "metric": "Iterative Route Analysis",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Jacoco"
+  },
+  {
+    "class": "UnreachablePathDetectionGhostCodeDiscovery",
+    "file": "UnreachablePathDetectionGhostCodeDiscovery.java",
+    "classification": "Unreachable Path Detection",
+    "metric": "Ghost Code Discovery",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Jacoco"
+  },
+  {
+    "class": "ExceptionPathHandlingErrorFlowVerification",
+    "file": "ExceptionPathHandlingErrorFlowVerification.java",
+    "classification": "Exception Path Handling",
+    "metric": "Error Flow Verification",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Jacoco"
+  },
+  {
+    "class": "MultiFunctionPathTrackingCrossComponentMapping",
+    "file": "MultiFunctionPathTrackingCrossComponentMapping.java",
+    "classification": "Multi-Function Path Tracking",
+    "metric": "Cross-Component Mapping",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Jacoco"
+  },
+  {
+    "class": "CICDIntegrationTestAutomatedQualityEnforcement",
+    "file": "CICDIntegrationTestAutomatedQualityEnforcement.java",
+    "classification": "CI/CD Integration Test",
+    "metric": "Automated Quality Enforcement",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Jacoco"
+  },
+  {
+    "class": "PathDetectionTestingPathCoverage%",
+    "file": "PathDetectionTestingPathCoverage%.java",
+    "classification": "Path Detection Testing",
+    "metric": "Path Coverage %",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Jacoco"
+  }
+]

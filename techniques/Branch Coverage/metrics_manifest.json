@@ -1,0 +1,65 @@
+[
+  {
+    "class": "ConditionalLogicTestingBooleanAccuracyCheck",
+    "file": "ConditionalLogicTestingBooleanAccuracyCheck.java",
+    "classification": "Conditional Logic Testing",
+    "metric": "Boolean Accuracy Check",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Spotbugs"
+  },
+  {
+    "class": "ControlFlowValidationSequenceIntegrityMapping",
+    "file": "ControlFlowValidationSequenceIntegrityMapping.java",
+    "classification": "Control Flow Validation",
+    "metric": "Sequence Integrity Mapping",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Spotbugs"
+  },
+  {
+    "class": "LoopConditionTestingIterationBoundaryVerification",
+    "file": "LoopConditionTestingIterationBoundaryVerification.java",
+    "classification": "Loop Condition Testing",
+    "metric": "Iteration Boundary Verification",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Spotbugs"
+  },
+  {
+    "class": "EdgeCaseDetectionBoundaryFailureIdentification",
+    "file": "EdgeCaseDetectionBoundaryFailureIdentification.java",
+    "classification": "Edge Case Detection",
+    "metric": "Boundary Failure Identification",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Spotbugs"
+  },
+  {
+    "class": "LogicErrorDetectionBranchMisdirectionDiscovery",
+    "file": "LogicErrorDetectionBranchMisdirectionDiscovery.java",
+    "classification": "Logic Error Detection",
+    "metric": "Branch Misdirection Discovery",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Spotbugs"
+  },
+  {
+    "class": "TestCaseCompletenessDecisionCoverageGapAnalysis",
+    "file": "TestCaseCompletenessDecisionCoverageGapAnalysis.java",
+    "classification": "Test Case Completeness",
+    "metric": "Decision Coverage Gap Analysis",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Spotbugs"
+  },
+  {
+    "class": "DecisionOutcomeVerificationBranchCoverage%",
+    "file": "DecisionOutcomeVerificationBranchCoverage%.java",
+    "classification": "Decision Outcome Verification",
+    "metric": "Branch Coverage %",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Spotbugs"
+  }
+]

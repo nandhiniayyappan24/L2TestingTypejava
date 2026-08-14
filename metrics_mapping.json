@@ -1,0 +1,252 @@
+{
+  "l2_testing_type": "Control Flow Testing",
+  "excel_sheet": "White Box",
+  "primary_tools": {
+    "CK": "0.42.0",
+    "CPD": "7.26.0",
+    "Checkstyle": "10.21.1",
+    "Git": "2.47.1",
+    "JaCoCo": "0.8.14",
+    "OWASP-Dependency-Check": "12.1.0",
+    "PIT": "1.19.6",
+    "PMD": "7.26.0",
+    "SpotBugs": "4.10.3",
+    "Static-DU-JaCoCo-composite": "0.8.14",
+    "diff-cover": "9.2.0"
+  },
+  "secondary_tools": {
+    "PMD 7.26 + Lizard": "7.26",
+    "JaCoCo 0.8.14": "0.8.14",
+    "PMD 7.26": "7.26",
+    "CPD (PMD 7.26)": "7.26",
+    "PMD 7.26 + Checkstyle": "7.26",
+    "SpotBugs 4.10.3 + FindSecBugs 1.14": "4.10.3",
+    "OWASP Dep-Check 13 / Grype": "13.0.0",
+    "JaCoCo 0.8.14 (branch proxy)": "0.8.14",
+    "PIT 1.19.6": "1.19.6",
+    "diff-cover + JaCoCo 0.8.14": "0.8.14",
+    "custom def-use (JaCoCo + AST)": "0.8.14",
+    "git / PyDriller": "2.7"
+  },
+  "enterprise_java_tools": {
+    "CK": "17.0",
+    "CPD": "8.0",
+    "Checkstyle": "21.0",
+    "Git": "8.0",
+    "JaCoCo": "8.0",
+    "OWASP-Dependency-Check": "8.0",
+    "PIT": "8.0",
+    "PMD": "8.0",
+    "SpotBugs": "11.0",
+    "Static-DU-JaCoCo-composite": "8.0",
+    "diff-cover": "8.0"
+  },
+  "technique_count": 3,
+  "metric_count": 22,
+  "techniques": {
+    "Branch Coverage": [
+      {
+        "class": "ConditionalLogicTestingBooleanAccuracyCheck",
+        "file": "ConditionalLogicTestingBooleanAccuracyCheck.java",
+        "classification": "Conditional Logic Testing",
+        "metric": "Boolean Accuracy Check",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Spotbugs"
+      },
+      {
+        "class": "ControlFlowValidationSequenceIntegrityMapping",
+        "file": "ControlFlowValidationSequenceIntegrityMapping.java",
+        "classification": "Control Flow Validation",
+        "metric": "Sequence Integrity Mapping",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Spotbugs"
+      },
+      {
+        "class": "LoopConditionTestingIterationBoundaryVerification",
+        "file": "LoopConditionTestingIterationBoundaryVerification.java",
+        "classification": "Loop Condition Testing",
+        "metric": "Iteration Boundary Verification",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Spotbugs"
+      },
+      {
+        "class": "EdgeCaseDetectionBoundaryFailureIdentification",
+        "file": "EdgeCaseDetectionBoundaryFailureIdentification.java",
+        "classification": "Edge Case Detection",
+        "metric": "Boundary Failure Identification",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Spotbugs"
+      },
+      {
+        "class": "LogicErrorDetectionBranchMisdirectionDiscovery",
+        "file": "LogicErrorDetectionBranchMisdirectionDiscovery.java",
+        "classification": "Logic Error Detection",
+        "metric": "Branch Misdirection Discovery",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Spotbugs"
+      },
+      {
+        "class": "TestCaseCompletenessDecisionCoverageGapAnalysis",
+        "file": "TestCaseCompletenessDecisionCoverageGapAnalysis.java",
+        "classification": "Test Case Completeness",
+        "metric": "Decision Coverage Gap Analysis",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Spotbugs"
+      },
+      {
+        "class": "DecisionOutcomeVerificationBranchCoverage%",
+        "file": "DecisionOutcomeVerificationBranchCoverage%.java",
+        "classification": "Decision Outcome Verification",
+        "metric": "Branch Coverage %",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Spotbugs"
+      }
+    ],
+    "Path Coverage": [
+      {
+        "class": "PathExecutionTrackingRetrievingData.WaitAFewSecondsAndTryToCutOrCopyAgain.",
+        "file": "PathExecutionTrackingRetrievingData.WaitAFewSecondsAndTryToCutOrCopyAgain..java",
+        "classification": "Path Execution Tracking",
+        "metric": "Retrieving data. Wait a few seconds and try to cut or copy again.",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Jacoco"
+      },
+      {
+        "class": "CompleteCoveragePathVerificationFullLogicValidation",
+        "file": "CompleteCoveragePathVerificationFullLogicValidation.java",
+        "classification": "Complete Coverage Path Verification",
+        "metric": "Full Logic Validation",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Jacoco"
+      },
+      {
+        "class": "PartialPathCoverageDetectionGapIdentification",
+        "file": "PartialPathCoverageDetectionGapIdentification.java",
+        "classification": "Partial Path Coverage Detection",
+        "metric": "Gap Identification",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Jacoco"
+      },
+      {
+        "class": "NestedConditionPathTestingDeepLogicProbing",
+        "file": "NestedConditionPathTestingDeepLogicProbing.java",
+        "classification": "Nested Condition Path Testing",
+        "metric": "Deep Logic Probing",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Jacoco"
+      },
+      {
+        "class": "LoopPathDetectionIterativeRouteAnalysis",
+        "file": "LoopPathDetectionIterativeRouteAnalysis.java",
+        "classification": "Loop Path Detection",
+        "metric": "Iterative Route Analysis",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Jacoco"
+      },
+      {
+        "class": "UnreachablePathDetectionGhostCodeDiscovery",
+        "file": "UnreachablePathDetectionGhostCodeDiscovery.java",
+        "classification": "Unreachable Path Detection",
+        "metric": "Ghost Code Discovery",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Jacoco"
+      },
+      {
+        "class": "ExceptionPathHandlingErrorFlowVerification",
+        "file": "ExceptionPathHandlingErrorFlowVerification.java",
+        "classification": "Exception Path Handling",
+        "metric": "Error Flow Verification",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Jacoco"
+      },
+      {
+        "class": "MultiFunctionPathTrackingCrossComponentMapping",
+        "file": "MultiFunctionPathTrackingCrossComponentMapping.java",
+        "classification": "Multi-Function Path Tracking",
+        "metric": "Cross-Component Mapping",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Jacoco"
+      },
+      {
+        "class": "CICDIntegrationTestAutomatedQualityEnforcement",
+        "file": "CICDIntegrationTestAutomatedQualityEnforcement.java",
+        "classification": "CI/CD Integration Test",
+        "metric": "Automated Quality Enforcement",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Jacoco"
+      },
+      {
+        "class": "PathDetectionTestingPathCoverage%",
+        "file": "PathDetectionTestingPathCoverage%.java",
+        "classification": "Path Detection Testing",
+        "metric": "Path Coverage %",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Jacoco"
+      }
+    ],
+    "Statement Coverage": [
+      {
+        "class": "UnitTestingSupportTestCaseGranularity",
+        "file": "UnitTestingSupportTestCaseGranularity.java",
+        "classification": "Unit Testing Support",
+        "metric": "Test Case Granularity",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Spotbugs"
+      },
+      {
+        "class": "DeadCodeDetectionUnreachableLogicIdentification",
+        "file": "DeadCodeDetectionUnreachableLogicIdentification.java",
+        "classification": "Dead Code Detection",
+        "metric": "Unreachable Logic Identification",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Spotbugs"
+      },
+      {
+        "class": "TestCompletenessEvaluationCoverageGapAnalysis",
+        "file": "TestCompletenessEvaluationCoverageGapAnalysis.java",
+        "classification": "Test Completeness Evaluation",
+        "metric": "Coverage Gap Analysis",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Spotbugs"
+      },
+      {
+        "class": "BasicLogicValidationSurfaceLevelCorrectness",
+        "file": "BasicLogicValidationSurfaceLevelCorrectness.java",
+        "classification": "Basic Logic Validation",
+        "metric": "Surface-Level Correctness",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Spotbugs"
+      },
+      {
+        "class": "CodeExecutionVerificationStatementCoverage%",
+        "file": "CodeExecutionVerificationStatementCoverage%.java",
+        "classification": "Code Execution Verification",
+        "metric": "Statement Coverage %",
+        "primary_tool": "JaCoCo",
+        "secondary_tool": "JaCoCo 0.8.14",
+        "excel_primary_tool": "Spotbugs"
+      }
+    ]
+  }
+}

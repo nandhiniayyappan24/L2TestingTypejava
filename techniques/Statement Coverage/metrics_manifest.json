@@ -1,0 +1,47 @@
+[
+  {
+    "class": "UnitTestingSupportTestCaseGranularity",
+    "file": "UnitTestingSupportTestCaseGranularity.java",
+    "classification": "Unit Testing Support",
+    "metric": "Test Case Granularity",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Spotbugs"
+  },
+  {
+    "class": "DeadCodeDetectionUnreachableLogicIdentification",
+    "file": "DeadCodeDetectionUnreachableLogicIdentification.java",
+    "classification": "Dead Code Detection",
+    "metric": "Unreachable Logic Identification",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Spotbugs"
+  },
+  {
+    "class": "TestCompletenessEvaluationCoverageGapAnalysis",
+    "file": "TestCompletenessEvaluationCoverageGapAnalysis.java",
+    "classification": "Test Completeness Evaluation",
+    "metric": "Coverage Gap Analysis",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Spotbugs"
+  },
+  {
+    "class": "BasicLogicValidationSurfaceLevelCorrectness",
+    "file": "BasicLogicValidationSurfaceLevelCorrectness.java",
+    "classification": "Basic Logic Validation",
+    "metric": "Surface-Level Correctness",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Spotbugs"
+  },
+  {
+    "class": "CodeExecutionVerificationStatementCoverage%",
+    "file": "CodeExecutionVerificationStatementCoverage%.java",
+    "classification": "Code Execution Verification",
+    "metric": "Statement Coverage %",
+    "primary_tool": "JaCoCo",
+    "secondary_tool": "JaCoCo 0.8.14",
+    "excel_primary_tool": "Spotbugs"
+  }
+]
