@@ -1,0 +1,65 @@
+[
+  {
+    "class": "DefectPropagationRiskDetectionMultiPointFailureProbability",
+    "file": "DefectPropagationRiskDetectionMultiPointFailureProbability.java",
+    "classification": "Defect Propagation Risk Detection",
+    "metric": "Multi-Point Failure Probability",
+    "primary_tool": "CPD",
+    "secondary_tool": "CPD (PMD 7.26)",
+    "excel_primary_tool": "CPD"
+  },
+  {
+    "class": "RefactoringIdentificationRedundancyLocalization",
+    "file": "RefactoringIdentificationRedundancyLocalization.java",
+    "classification": "Refactoring Identification",
+    "metric": "Redundancy Localization",
+    "primary_tool": "CPD",
+    "secondary_tool": "CPD (PMD 7.26)",
+    "excel_primary_tool": "CPD"
+  },
+  {
+    "class": "CodeQualityAssessmentStructuralCleanlinessScore",
+    "file": "CodeQualityAssessmentStructuralCleanlinessScore.java",
+    "classification": "Code Quality Assessment",
+    "metric": "Structural Cleanliness Score",
+    "primary_tool": "CPD",
+    "secondary_tool": "CPD (PMD 7.26)",
+    "excel_primary_tool": "CPD"
+  },
+  {
+    "class": "TestMaintenanceReductionTestSuiteStreamlining",
+    "file": "TestMaintenanceReductionTestSuiteStreamlining.java",
+    "classification": "Test Maintenance Reduction",
+    "metric": "Test Suite Streamlining",
+    "primary_tool": "CPD",
+    "secondary_tool": "CPD (PMD 7.26)",
+    "excel_primary_tool": "CPD"
+  },
+  {
+    "class": "RefactoringOpportunityDetectionAbstractionPotential",
+    "file": "RefactoringOpportunityDetectionAbstractionPotential.java",
+    "classification": "Refactoring Opportunity Detection",
+    "metric": "Abstraction Potential",
+    "primary_tool": "CPD",
+    "secondary_tool": "CPD (PMD 7.26)",
+    "excel_primary_tool": "CPD"
+  },
+  {
+    "class": "RiskBasedTestingPrioritizationRegressionFocusMapping",
+    "file": "RiskBasedTestingPrioritizationRegressionFocusMapping.java",
+    "classification": "Risk-Based Testing Prioritization",
+    "metric": "Regression Focus Mapping",
+    "primary_tool": "CPD",
+    "secondary_tool": "CPD (PMD 7.26)",
+    "excel_primary_tool": "CPD"
+  },
+  {
+    "class": "MaintainabilityTestingSynchronizationVerification",
+    "file": "MaintainabilityTestingSynchronizationVerification.java",
+    "classification": "Maintainability Testing",
+    "metric": "Synchronization Verification",
+    "primary_tool": "CPD",
+    "secondary_tool": "CPD (PMD 7.26)",
+    "excel_primary_tool": "CPD"
+  }
+]

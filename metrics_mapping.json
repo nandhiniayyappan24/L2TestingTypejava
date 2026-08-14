@@ -1,0 +1,113 @@
+{
+  "l2_testing_type": "Code Quality Auditing",
+  "excel_sheet": "White Box",
+  "primary_tools": {
+    "CK": "0.42.0",
+    "CPD": "7.26.0",
+    "Checkstyle": "10.21.1",
+    "Git": "2.47.1",
+    "JaCoCo": "0.8.14",
+    "OWASP-Dependency-Check": "12.1.0",
+    "PIT": "1.19.6",
+    "PMD": "7.26.0",
+    "SpotBugs": "4.10.3",
+    "Static-DU-JaCoCo-composite": "0.8.14",
+    "diff-cover": "9.2.0"
+  },
+  "secondary_tools": {
+    "PMD 7.26 + Lizard": "7.26",
+    "JaCoCo 0.8.14": "0.8.14",
+    "PMD 7.26": "7.26",
+    "CPD (PMD 7.26)": "7.26",
+    "PMD 7.26 + Checkstyle": "7.26",
+    "SpotBugs 4.10.3 + FindSecBugs 1.14": "4.10.3",
+    "OWASP Dep-Check 13 / Grype": "13.0.0",
+    "JaCoCo 0.8.14 (branch proxy)": "0.8.14",
+    "PIT 1.19.6": "1.19.6",
+    "diff-cover + JaCoCo 0.8.14": "0.8.14",
+    "custom def-use (JaCoCo + AST)": "0.8.14",
+    "git / PyDriller": "2.7"
+  },
+  "enterprise_java_tools": {
+    "CK": "17.0",
+    "CPD": "8.0",
+    "Checkstyle": "21.0",
+    "Git": "8.0",
+    "JaCoCo": "8.0",
+    "OWASP-Dependency-Check": "8.0",
+    "PIT": "8.0",
+    "PMD": "8.0",
+    "SpotBugs": "11.0",
+    "Static-DU-JaCoCo-composite": "8.0",
+    "diff-cover": "8.0"
+  },
+  "technique_count": 1,
+  "metric_count": 7,
+  "techniques": {
+    "Code Duplication": [
+      {
+        "class": "DefectPropagationRiskDetectionMultiPointFailureProbability",
+        "file": "DefectPropagationRiskDetectionMultiPointFailureProbability.java",
+        "classification": "Defect Propagation Risk Detection",
+        "metric": "Multi-Point Failure Probability",
+        "primary_tool": "CPD",
+        "secondary_tool": "CPD (PMD 7.26)",
+        "excel_primary_tool": "CPD"
+      },
+      {
+        "class": "RefactoringIdentificationRedundancyLocalization",
+        "file": "RefactoringIdentificationRedundancyLocalization.java",
+        "classification": "Refactoring Identification",
+        "metric": "Redundancy Localization",
+        "primary_tool": "CPD",
+        "secondary_tool": "CPD (PMD 7.26)",
+        "excel_primary_tool": "CPD"
+      },
+      {
+        "class": "CodeQualityAssessmentStructuralCleanlinessScore",
+        "file": "CodeQualityAssessmentStructuralCleanlinessScore.java",
+        "classification": "Code Quality Assessment",
+        "metric": "Structural Cleanliness Score",
+        "primary_tool": "CPD",
+        "secondary_tool": "CPD (PMD 7.26)",
+        "excel_primary_tool": "CPD"
+      },
+      {
+        "class": "TestMaintenanceReductionTestSuiteStreamlining",
+        "file": "TestMaintenanceReductionTestSuiteStreamlining.java",
+        "classification": "Test Maintenance Reduction",
+        "metric": "Test Suite Streamlining",
+        "primary_tool": "CPD",
+        "secondary_tool": "CPD (PMD 7.26)",
+        "excel_primary_tool": "CPD"
+      },
+      {
+        "class": "RefactoringOpportunityDetectionAbstractionPotential",
+        "file": "RefactoringOpportunityDetectionAbstractionPotential.java",
+        "classification": "Refactoring Opportunity Detection",
+        "metric": "Abstraction Potential",
+        "primary_tool": "CPD",
+        "secondary_tool": "CPD (PMD 7.26)",
+        "excel_primary_tool": "CPD"
+      },
+      {
+        "class": "RiskBasedTestingPrioritizationRegressionFocusMapping",
+        "file": "RiskBasedTestingPrioritizationRegressionFocusMapping.java",
+        "classification": "Risk-Based Testing Prioritization",
+        "metric": "Regression Focus Mapping",
+        "primary_tool": "CPD",
+        "secondary_tool": "CPD (PMD 7.26)",
+        "excel_primary_tool": "CPD"
+      },
+      {
+        "class": "MaintainabilityTestingSynchronizationVerification",
+        "file": "MaintainabilityTestingSynchronizationVerification.java",
+        "classification": "Maintainability Testing",
+        "metric": "Synchronization Verification",
+        "primary_tool": "CPD",
+        "secondary_tool": "CPD (PMD 7.26)",
+        "excel_primary_tool": "CPD"
+      }
+    ]
+  }
+}
