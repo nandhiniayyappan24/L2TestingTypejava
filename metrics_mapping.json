@@ -1,0 +1,158 @@
+{
+  "l2_testing_type": "Static Code Analysis",
+  "excel_sheet": "White Box",
+  "primary_tools": {
+    "CK": "0.42.0",
+    "CPD": "7.26.0",
+    "Checkstyle": "10.21.1",
+    "Git": "2.47.1",
+    "JaCoCo": "0.8.14",
+    "OWASP-Dependency-Check": "12.1.0",
+    "PIT": "1.19.6",
+    "PMD": "7.26.0",
+    "SpotBugs": "4.10.3",
+    "Static-DU-JaCoCo-composite": "0.8.14",
+    "diff-cover": "9.2.0"
+  },
+  "secondary_tools": {
+    "PMD 7.26 + Lizard": "7.26",
+    "JaCoCo 0.8.14": "0.8.14",
+    "PMD 7.26": "7.26",
+    "CPD (PMD 7.26)": "7.26",
+    "PMD 7.26 + Checkstyle": "7.26",
+    "SpotBugs 4.10.3 + FindSecBugs 1.14": "4.10.3",
+    "OWASP Dep-Check 13 / Grype": "13.0.0",
+    "JaCoCo 0.8.14 (branch proxy)": "0.8.14",
+    "PIT 1.19.6": "1.19.6",
+    "diff-cover + JaCoCo 0.8.14": "0.8.14",
+    "custom def-use (JaCoCo + AST)": "0.8.14",
+    "git / PyDriller": "2.7"
+  },
+  "enterprise_java_tools": {
+    "CK": "17.0",
+    "CPD": "8.0",
+    "Checkstyle": "21.0",
+    "Git": "8.0",
+    "JaCoCo": "8.0",
+    "OWASP-Dependency-Check": "8.0",
+    "PIT": "8.0",
+    "PMD": "8.0",
+    "SpotBugs": "11.0",
+    "Static-DU-JaCoCo-composite": "8.0",
+    "diff-cover": "8.0"
+  },
+  "technique_count": 1,
+  "metric_count": 12,
+  "techniques": {
+    "Lint / Rule Violations": [
+      {
+        "class": "RuleDetectionTestViolationDensityPerKLOC",
+        "file": "RuleDetectionTestViolationDensityPerKLOC.java",
+        "classification": "Rule Detection Test",
+        "metric": "Violation Density per KLOC",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Checkstyle"
+      },
+      {
+        "class": "UnusedVariableDetectionResourceWasteIdentification",
+        "file": "UnusedVariableDetectionResourceWasteIdentification.java",
+        "classification": "Unused Variable Detection",
+        "metric": "Resource Waste Identification",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Checkstyle"
+      },
+      {
+        "class": "NamingConventionValidationSemanticConsistencyScore",
+        "file": "NamingConventionValidationSemanticConsistencyScore.java",
+        "classification": "Naming Convention Validation",
+        "metric": "Semantic Consistency Score",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Checkstyle"
+      },
+      {
+        "class": "CodeStyleRuleValidationSyntacticUniformityScore",
+        "file": "CodeStyleRuleValidationSyntacticUniformityScore.java",
+        "classification": "Code Style Rule Validation",
+        "metric": "Syntactic Uniformity Score",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Checkstyle"
+      },
+      {
+        "class": "ComplexityRuleDetectionStructuralThresholdMonitoring",
+        "file": "ComplexityRuleDetectionStructuralThresholdMonitoring.java",
+        "classification": "Complexity Rule Detection",
+        "metric": "Structural Threshold Monitoring",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Checkstyle"
+      },
+      {
+        "class": "RuleSeverityClassificationImpactPrioritization",
+        "file": "RuleSeverityClassificationImpactPrioritization.java",
+        "classification": "Rule Severity Classification",
+        "metric": "Impact Prioritization",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Checkstyle"
+      },
+      {
+        "class": "MultipleViolationsDetectionAggregatedRiskAssessment",
+        "file": "MultipleViolationsDetectionAggregatedRiskAssessment.java",
+        "classification": "Multiple Violations Detection",
+        "metric": "Aggregated Risk Assessment",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Checkstyle"
+      },
+      {
+        "class": "FalsePositivePreventionAccuracyTuning",
+        "file": "FalsePositivePreventionAccuracyTuning.java",
+        "classification": "False Positive Prevention",
+        "metric": "Accuracy Tuning",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Checkstyle"
+      },
+      {
+        "class": "CustomRuleValidationProjectSpecificEnforcement",
+        "file": "CustomRuleValidationProjectSpecificEnforcement.java",
+        "classification": "Custom Rule Validation",
+        "metric": "Project-Specific Enforcement",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Checkstyle"
+      },
+      {
+        "class": "ConfigurationFileHandlingEnvironmentStandardization",
+        "file": "ConfigurationFileHandlingEnvironmentStandardization.java",
+        "classification": "Configuration File Handling",
+        "metric": "Environment Standardization",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Checkstyle"
+      },
+      {
+        "class": "CICDIntegrationValidationAutomatedGatekeeping",
+        "file": "CICDIntegrationValidationAutomatedGatekeeping.java",
+        "classification": "CI/CD Integration Validation",
+        "metric": "Automated Gatekeeping",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Checkstyle"
+      },
+      {
+        "class": "ViolationReportingValidationQualityAuditTrail",
+        "file": "ViolationReportingValidationQualityAuditTrail.java",
+        "classification": "Violation Reporting Validation",
+        "metric": "Quality Audit Trail",
+        "primary_tool": "Checkstyle",
+        "secondary_tool": "PMD 7.26",
+        "excel_primary_tool": "Checkstyle"
+      }
+    ]
+  }
+}

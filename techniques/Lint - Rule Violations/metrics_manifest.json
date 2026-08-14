@@ -1,0 +1,110 @@
+[
+  {
+    "class": "RuleDetectionTestViolationDensityPerKLOC",
+    "file": "RuleDetectionTestViolationDensityPerKLOC.java",
+    "classification": "Rule Detection Test",
+    "metric": "Violation Density per KLOC",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Checkstyle"
+  },
+  {
+    "class": "UnusedVariableDetectionResourceWasteIdentification",
+    "file": "UnusedVariableDetectionResourceWasteIdentification.java",
+    "classification": "Unused Variable Detection",
+    "metric": "Resource Waste Identification",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Checkstyle"
+  },
+  {
+    "class": "NamingConventionValidationSemanticConsistencyScore",
+    "file": "NamingConventionValidationSemanticConsistencyScore.java",
+    "classification": "Naming Convention Validation",
+    "metric": "Semantic Consistency Score",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Checkstyle"
+  },
+  {
+    "class": "CodeStyleRuleValidationSyntacticUniformityScore",
+    "file": "CodeStyleRuleValidationSyntacticUniformityScore.java",
+    "classification": "Code Style Rule Validation",
+    "metric": "Syntactic Uniformity Score",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Checkstyle"
+  },
+  {
+    "class": "ComplexityRuleDetectionStructuralThresholdMonitoring",
+    "file": "ComplexityRuleDetectionStructuralThresholdMonitoring.java",
+    "classification": "Complexity Rule Detection",
+    "metric": "Structural Threshold Monitoring",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Checkstyle"
+  },
+  {
+    "class": "RuleSeverityClassificationImpactPrioritization",
+    "file": "RuleSeverityClassificationImpactPrioritization.java",
+    "classification": "Rule Severity Classification",
+    "metric": "Impact Prioritization",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Checkstyle"
+  },
+  {
+    "class": "MultipleViolationsDetectionAggregatedRiskAssessment",
+    "file": "MultipleViolationsDetectionAggregatedRiskAssessment.java",
+    "classification": "Multiple Violations Detection",
+    "metric": "Aggregated Risk Assessment",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Checkstyle"
+  },
+  {
+    "class": "FalsePositivePreventionAccuracyTuning",
+    "file": "FalsePositivePreventionAccuracyTuning.java",
+    "classification": "False Positive Prevention",
+    "metric": "Accuracy Tuning",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Checkstyle"
+  },
+  {
+    "class": "CustomRuleValidationProjectSpecificEnforcement",
+    "file": "CustomRuleValidationProjectSpecificEnforcement.java",
+    "classification": "Custom Rule Validation",
+    "metric": "Project-Specific Enforcement",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Checkstyle"
+  },
+  {
+    "class": "ConfigurationFileHandlingEnvironmentStandardization",
+    "file": "ConfigurationFileHandlingEnvironmentStandardization.java",
+    "classification": "Configuration File Handling",
+    "metric": "Environment Standardization",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Checkstyle"
+  },
+  {
+    "class": "CICDIntegrationValidationAutomatedGatekeeping",
+    "file": "CICDIntegrationValidationAutomatedGatekeeping.java",
+    "classification": "CI/CD Integration Validation",
+    "metric": "Automated Gatekeeping",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Checkstyle"
+  },
+  {
+    "class": "ViolationReportingValidationQualityAuditTrail",
+    "file": "ViolationReportingValidationQualityAuditTrail.java",
+    "classification": "Violation Reporting Validation",
+    "metric": "Quality Audit Trail",
+    "primary_tool": "Checkstyle",
+    "secondary_tool": "PMD 7.26",
+    "excel_primary_tool": "Checkstyle"
+  }
+]
