@@ -1,0 +1,14 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.class
+*.jar
+*.war
+*.log
+build_report.json
+.jacoco/
+pit-reports/
+dependency-check-report/
